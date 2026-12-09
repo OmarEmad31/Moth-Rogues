@@ -31,7 +31,7 @@
   const navNum = $(".nav__num");
   const navName = $(".nav__name");
   const themes = {
-    "field-light": ["#F2F2F0", "#141414", "#141414"],
+    "field-light": ["#E4E4E1", "#141414", "#141414"],
     "field-ink": ["#141414", "#E4E4E1", "#E4E4E1"],
     "field-graphite": ["#3B3B39", "#E4E4E1", "#E4E4E1"],
     paper: ["#E4E4E1", "#141414", "#141414"],
@@ -158,7 +158,12 @@
       onToggle: (self) => self.isActive && setTheme(sec),
     });
   });
-  setTheme(sections[0]);
+  const syncTheme = () => {
+    const sec = sections.find((s) => { const r = s.getBoundingClientRect(); return r.top <= 56 && r.bottom > 56; }) || sections[0];
+    setTheme(sec);
+  };
+  ScrollTrigger.addEventListener("refresh", syncTheme);
+  syncTheme();
 
   // reading progress
   gsap.to(".nav__progress span", {
@@ -245,7 +250,7 @@
     // statement + manifesto: words ink in as you read
     $$(".reveal-words, .manifesto__text").forEach((el) => {
       const split = SplitText.create(el, { type: "words", wordsClass: "w" });
-      gsap.fromTo(split.words, { opacity: 0.14 }, {
+      gsap.fromTo(split.words, { opacity: 0.07 }, {
         opacity: 1,
         ease: "none",
         stagger: 0.1,
@@ -285,9 +290,9 @@
       $$(sel).forEach((group) => {
         const kids = [...group.children];
         gsap.from(kids, {
-          y: 26,
+          y: 14,
           opacity: 0,
-          duration: 0.8,
+          duration: 1.1,
           ease: "power3.out",
           stagger: (i) => Math.min(i, 6) * 0.055 + (i > 0 ? 0.02 : 0),
           scrollTrigger: { trigger: group, start: "top 86%", once: true },
@@ -297,16 +302,16 @@
 
     // positioning map: dots land
     gsap.from(".map__dot", {
-      scale: 0.6, opacity: 0, duration: 0.7, ease: "back.out(1.8)", stagger: 0.07,
+      scale: 0.9, opacity: 0, duration: 0.9, ease: "power3.out", stagger: 0.07,
       scrollTrigger: { trigger: ".map", start: "top 75%", once: true },
     });
 
     // packaging scene: objects scatter onto the table
     const packTl = gsap.timeline({ scrollTrigger: { trigger: ".pack__scene", start: "top 72%", once: true } });
-    packTl.from(".gazette", { y: 80, rotate: -8, opacity: 0, duration: 1, ease: "expo.out" })
-      .from(".pack__card", { x: 80, rotate: 18, opacity: 0, duration: 0.9, ease: "expo.out" }, 0.15)
-      .from(".pack__sticker", { scale: 0.7, rotate: -40, opacity: 0, duration: 0.8, ease: "back.out(1.6)" }, 0.3)
-      .from(".pack__tag", { y: 60, rotate: 10, opacity: 0, duration: 0.9, ease: "expo.out" }, 0.4);
+    packTl.from(".gazette", { y: 40, opacity: 0, duration: 1.2, ease: "expo.out" })
+      .from(".pack__card", { x: 40, opacity: 0, duration: 1.1, ease: "expo.out" }, 0.15)
+      .from(".pack__sticker", { scale: 0.94, opacity: 0, duration: 1, ease: "expo.out" }, 0.3)
+      .from(".pack__tag", { y: 30, opacity: 0, duration: 1.1, ease: "expo.out" }, 0.4);
 
     // posters: moth lands on the launch poster
 

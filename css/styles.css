@@ -415,7 +415,7 @@ body.index-open .nav { --nav-bg: var(--paper-hi) !important; --nav-fg: var(--ink
 .map__dot--us::before { display: none; }
 .map__dot--us svg { width: 1.6em; height: .8em; transform: rotate(-8deg); }
 
-.lessons { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1.5px solid var(--ink); margin-bottom: clamp(5rem, 10vw, 9rem); }
+.lessons { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1.5px solid var(--ink); margin-bottom: clamp(5rem, 10vw, 9rem); }
 .lessons__col { padding: 1.5rem 1.5rem 1rem; border-right: 1.5px solid var(--ink); }
 .lessons__col:first-child { padding-left: 0; }
 .lessons__col:last-child { border-right: 0; }
@@ -1021,6 +1021,34 @@ body.index-open .nav { --nav-bg: var(--paper-hi) !important; --nav-fg: var(--ink
   .piece--2 .piece__imgs { grid-template-columns: 1fr; }
   .piece--3 .piece__fig:first-child { grid-column: 1 / -1; }
 }
+
+/* ---------- Mood v2: a little darker, quieter ---------- */
+/* no bright white grounds: the lightest field is concrete */
+.field-light { background: var(--paper); --bg: var(--paper); }
+/* nothing tilts like a scrapbook; type and stamps sit straight */
+.tag, .stamp, .stamp--big { transform: none; }
+.cover__p--a, .cover__p--b, .cover__p--c { transform: none; }
+.gazette { transform: rotate(-1deg); }
+.pack__sticker { transform: rotate(-5deg); }
+.pack__tag { transform: rotate(-2deg); }
+/* photographs: deeper blacks, a soft vignette, like a print in low light */
+.print img { filter: grayscale(1) contrast(1.16) brightness(.9); }
+.print::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(ellipse 75% 70% at 50% 45%, transparent 50%, rgba(12,12,12,.38) 100%);
+}
+.print figcaption { background: var(--ink); color: var(--paper); opacity: .85; }
+/* the book opens at night */
+.loader { background: var(--ink); color: var(--paper); }
+.cover { background: radial-gradient(ellipse 90% 70% at 70% 30%, #232322 0%, var(--ink) 70%); }
+.cover__p { background: var(--ink-2); }
+.cover .print img { mix-blend-mode: normal; filter: grayscale(1) contrast(1.2) brightness(.72); }
+.cover .print::after { background-image: radial-gradient(rgba(0,0,0,.6) .9px, transparent 1.2px); opacity: .45; }
+.cover__stamp { border: 0; outline: 0; padding: 0; font-weight: 400; letter-spacing: .32em; opacity: .55; }
+.cover__lede { opacity: .72; }
+.cover .wordmark { color: var(--paper-hi); }
+/* ghost text: running heads and notes recede */
+.ch-run, .note { opacity: .55; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
