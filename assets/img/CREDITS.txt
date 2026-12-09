@@ -1,0 +1,12 @@
+All photographs sourced from Unsplash (free licence, unsplash.com/license) as PLACEHOLDER mood imagery
+for a preliminary brand book. They are not Paper Saints shoots and must be replaced with original photography.
+Original Unsplash photo IDs:
+saint-pink 1523477800337-966dbabe060b | saint-hood 1564557287817-3785e38ec1f5 | saint-curls 1721637635502-b0abaaa75edb
+saint-denim 1517841905240-472988babdf9 | product-hoodie 1578768079052-aa76e52ff62e | saint-red 1762743412345-a31d94cd5a88
+saint-crouch 1652823780977-b22c0ed84c97 | cairo-alley 1523305145516-55d43c07009e | cairo-downtown 1724921812241-6554e4703ef0
+cairo-zeena 1746058338179-bdfaaab38dde | cairo-market 1569531955317-390fbbc73f17 | cairo-shutters 1538826190883-cae85065dfda
+cairo-crowd 1652022262085-d454346a353e | comm-rooftop 1562859731-e3b377491cde | comm-wall 1625740597155-0c54e79a3d87
+comm-night 1695128751971-b3b050b5e13e | comm-bridge 1754274095950-a32ce1278bb1 | comm-bench 1764769870016-55a613909e4e
+comm-walk 1594252475334-bba89a94974f | product-tees 1562157873-818bc0726f68 | product-rack 1540221652346-e5dd6b50f3e7
+product-stack 1504198458649-3128b932f49e
+URL pattern: https://images.unsplash.com/photo-<ID>

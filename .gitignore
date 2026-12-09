@@ -1,0 +1,10 @@
+# local tooling
+.claude/
+.impeccable/
+# GSAP now loads from cdnjs
+js/vendor/
+# photos not used on the page
+assets/img/cairo-crowd.webp
+assets/img/comm-night.webp
+assets/img/comm-wall.webp
+assets/img/product-rack.webp
