@@ -45,9 +45,9 @@ export const PRODUCTS = [
     spec: ["280 gsm", "Regular fit", "Straight body", "Branding: none"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "carbon", name: "Carbon", hex: "#3D3B37", code: "MR-T01-CRB", images: [IMG + "tee-carbon.webp?v=3"] },
-      { id: "cream",  name: "Cream",  hex: "#E8DCC2", code: "MR-T01-CRM", images: [IMG + "tee-cream.webp?v=3"] },
-      { id: "coffee", name: "Coffee", hex: "#7D604E", code: "MR-T01-COF", images: [IMG + "tee-coffee.webp?v=3"] },
+      { id: "carbon", name: "Carbon", hex: "#3D3B37", code: "MR-T01-CRB", images: [IMG + "tee-carbon.webp?v=4"] },
+      { id: "cream",  name: "Cream",  hex: "#E8DCC2", code: "MR-T01-CRM", images: [IMG + "tee-cream.webp?v=4"] },
+      { id: "coffee", name: "Coffee", hex: "#7D604E", code: "MR-T01-COF", images: [IMG + "tee-coffee.webp?v=4"] },
     ],
   },
   {
@@ -60,8 +60,8 @@ export const PRODUCTS = [
     spec: ["260 gsm", "Even 12 mm stripe or mixed widths"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=3"] },
-      { id: "coffee", name: "Coffee",      hex: "#6B4B31", hex2: "#E9DFC7", code: "MR-T02-COF", images: [IMG + "stripe-coffee.webp?v=3"] },
+      { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=4"] },
+      { id: "coffee", name: "Coffee",      hex: "#6B4B31", hex2: "#E9DFC7", code: "MR-T02-COF", images: [IMG + "stripe-coffee.webp?v=4"] },
     ],
   },
   {
@@ -74,8 +74,8 @@ export const PRODUCTS = [
     spec: ["260 gsm jersey", "Knitted collar", "Regular fit"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "carbon", name: "Carbon", hex: "#3C3B37", hex2: "#E9E3D3", code: "MR-P01-CRB", images: [IMG + "polo-carbon.webp?v=3"] },
-      { id: "toffee", name: "Toffee", hex: "#A47A58", hex2: "#E9E3D3", code: "MR-P01-TOF", images: [IMG + "polo-toffee.webp?v=3"] },
+      { id: "carbon", name: "Carbon", hex: "#3C3B37", hex2: "#E9E3D3", code: "MR-P01-CRB", images: [IMG + "polo-carbon.webp?v=4"] },
+      { id: "stone", name: "Stone / Warm Yellow", hex: "#6B6A64", hex2: "#E0B44C", code: "MR-P01-STN", images: [IMG + "polo-stone.webp?v=4"] },
     ],
   },
   {
@@ -88,7 +88,7 @@ export const PRODUCTS = [
     spec: ["240 gsm cotton", "Tonal horn buttons", "Black only"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=3", IMG + "henley-back.webp?v=3"] },
+      { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=4", IMG + "henley-back.webp?v=4"] },
     ],
   },
   {
@@ -101,7 +101,7 @@ export const PRODUCTS = [
     spec: ["Cream", "Carbon and ash ink", "Stamp texture", "Upper back"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-T03-RND", images: [IMG + "roundel-front.webp?v=3", IMG + "roundel-back.webp?v=3"] },
+      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-T03-RND", images: [IMG + "roundel-front.webp?v=4", IMG + "roundel-back.webp?v=4"] },
     ],
   },
   {
@@ -114,9 +114,9 @@ export const PRODUCTS = [
     spec: ["Signature tone on tone on the coin pocket", "Even fade, no wash marks"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=3"] },
-      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=3"] },
-      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=3"] },
+      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=4"] },
+      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=4"] },
+      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=4"] },
     ],
   },
   {
@@ -129,7 +129,7 @@ export const PRODUCTS = [
     spec: ["Washed ash", "Graphite thread signature", "Metal buckle strap"],
     price: UNSET.price, sizes: ["One size"],
     colours: [
-      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=3", IMG + "cap-back.webp?v=3"] },
+      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=4", IMG + "cap-back.webp?v=4"] },
     ],
   },
 ];

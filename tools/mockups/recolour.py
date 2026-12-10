@@ -13,6 +13,9 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 args = sys.argv[1:]
+newsecond = None                            # --second-to hex : also change the second colour (e.g. stripes)
+if "--second-to" in args:
+    i = args.index("--second-to"); newsecond = args[i + 1]; del args[i:i + 2]
 keep = []                                   # --keep x0,y0,x1,y1 : boxes left untouched (patches, labels)
 while "--keep" in args:
     i = args.index("--keep"); keep.append([int(v) for v in args[i + 1].split(",")]); del args[i:i + 2]
@@ -45,7 +48,7 @@ if second:
     a, b = coef[0].reshape(h, w), coef[1].reshape(h, w)
     fit = a[..., None] * G + b[..., None] * K
     res = np.linalg.norm(p - fit, axis=2)
-    newp = a[..., None] * N + b[..., None] * K
+    newp = a[..., None] * N + b[..., None] * (rgb(newsecond) if newsecond else K)
     wgt = np.clip((40 - res) / 20, 0, 1) * (a > 0.02)
 else:
     a = (p @ G) / (G @ G)

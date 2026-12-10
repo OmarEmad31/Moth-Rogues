@@ -31,7 +31,7 @@ JOBS = {
     "stripe-navy":   (["--dark-only", "300,100,430,150"], JERSEY, "jersey", {"seed": 4}),
     "stripe-coffee": (["--dark-only", "300,100,430,150"], JERSEY, "jersey", {"seed": 6}),
     "polo-carbon":    (["--dark-only", "300,105,420,150"], JERSEY, "pique", {"seed": 2}),
-    "polo-toffee": (["--dark-only", "300,105,420,150"], JERSEY, "pique", {"seed": 9}),
+    "polo-stone": (["--dark-only", "300,105,420,150"], JERSEY, "pique", {"seed": 9}),
     "henley-front":  (["--tonal"], JERSEY, "jersey", {"seed": 11}),
     "henley-back":   (["--tonal", "200,45,320,85"], JERSEY, "jersey", {"seed": 12}),
     "roundel-front": (["135,100,400,140"], JERSEY, "jersey", {"seed": 13}),
