@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moth Rogues — Showroom, Issue 01</title>
+<meta name="description" content="The Moth Rogues showroom: lay out Issue 01 &quot;Downtown&quot;, mix pieces and colours, and save your looks.">
+<meta name="theme-color" content="#E4E4E1">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Archivo:wdth,wght@62..125,400..900&family=Courier+Prime:wght@400;700&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="showroom.css">
+</head>
+<body class="is-loading">
+
+<div class="sr-loader" aria-hidden="true">
+  <p class="sr-loader__mark">moth rogues</p>
+  <p class="sr-loader__meta"><span>Showroom</span><span class="sr-loader__state">Setting the shots</span></p>
+  <span class="sr-loader__bar"><i></i></span>
+</div>
+
+<header class="sr-head">
+  <a class="sr-head__mark" href="../index.html" aria-label="Moth Rogues brand book">moth rogues</a>
+  <p class="sr-head__title"><span class="sr-mono">Showroom</span><b>Issue 01 &ldquo;Downtown&rdquo;</b></p>
+  <a class="sr-head__link sr-mono" href="../index.html#product">Brand book</a>
+</header>
+
+<main class="sr" id="main">
+  <aside class="sr-rail" data-panel="pieces" aria-label="The collection">
+    <p class="sr-label">Categories</p>
+    <ol class="sr-cats" id="cats"></ol>
+    <div class="sr-products" id="products"></div>
+  </aside>
+
+  <section class="sr-stage" aria-label="Product shots">
+    <div class="sr-canvas" id="canvas" tabindex="0" aria-label="Product shots. Use the arrow keys to change view, plus and minus to zoom."></div>
+    <div class="sr-stage__top">
+      <p class="sr-lookname"><span class="sr-mono">Look</span> <b id="lookName">Unsaved</b></p>
+      <div class="sr-views" role="group" aria-label="Views">
+        <button class="sr-chip" data-view="look" aria-pressed="true">Look</button>
+        <button class="sr-chip" data-view="front">Front</button>
+        <button class="sr-chip" data-view="back">Back</button>
+        <button class="sr-chip" data-view="detail">Detail</button>
+      </div>
+    </div>
+    <div class="sr-zoom" role="group" aria-label="Zoom">
+      <button class="sr-sq" data-zoom="in" aria-label="Zoom in">+</button>
+      <button class="sr-sq" data-zoom="out" aria-label="Zoom out">&minus;</button>
+      <button class="sr-sq sr-sq--txt" data-zoom="fit" aria-label="Fit to the stage">Fit</button>
+    </div>
+    <p class="sr-hint sr-mono">Scroll to zoom &middot; Drag to move</p>
+    <span class="sr-stage__no sr-mono" aria-hidden="true">Issue 01 &middot; Flat shots</span>
+  </section>
+
+  <aside class="sr-detail" id="detail" data-panel="details" aria-label="Selected piece" aria-live="polite"></aside>
+
+  <footer class="sr-look" data-panel="look" aria-label="The look">
+    <div class="sr-look__head">
+      <p class="sr-label">The look</p>
+      <p class="sr-look__count sr-mono" id="lookCount">0 pieces</p>
+    </div>
+    <ol class="sr-slots" id="slots"></ol>
+    <div class="sr-actions">
+      <button class="sr-btn sr-btn--ghost" data-act="reset">Reset</button>
+      <button class="sr-btn sr-btn--ghost" data-act="looks">Saved looks <span id="looksCount">0</span></button>
+      <button class="sr-btn sr-btn--ghost" data-act="share">Share</button>
+      <button class="sr-btn sr-btn--ghost" data-act="export">Export image</button>
+      <button class="sr-btn sr-btn--ink" data-act="save">Save look</button>
+    </div>
+  </footer>
+</main>
+
+<nav class="sr-tabs" aria-label="Showroom sections">
+  <button class="sr-tab" data-tab="pieces" aria-pressed="true">Pieces</button>
+  <button class="sr-tab" data-tab="details" aria-pressed="false">Details</button>
+  <button class="sr-tab" data-tab="look" aria-pressed="false">The look <span id="tabCount">0</span></button>
+</nav>
+
+<dialog class="sr-dialog" id="saveDlg" aria-labelledby="saveTitle">
+  <form method="dialog" class="sr-form" id="saveForm">
+    <p class="sr-label" id="saveTitle">Save this look</p>
+    <img class="sr-form__thumb" id="saveThumb" alt="">
+    <label class="sr-field"><span class="sr-mono">Name</span><input id="saveName" maxlength="40" autocomplete="off" placeholder="Friday, rooftop" required></label>
+    <p class="sr-form__list sr-mono" id="savePieces"></p>
+    <div class="sr-form__row">
+      <button class="sr-btn sr-btn--ghost" value="cancel" formnovalidate>Cancel</button>
+      <button class="sr-btn sr-btn--ink" value="save">Save look</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="sr-drawer" id="looksDlg" aria-labelledby="looksTitle">
+  <div class="sr-drawer__head">
+    <p class="sr-label" id="looksTitle">Saved looks</p>
+    <button class="sr-sq" data-close aria-label="Close">&times;</button>
+  </div>
+  <p class="sr-drawer__note">Saved in this browser. Tick two to compare them side by side.</p>
+  <ol class="sr-looks" id="looksList"></ol>
+  <div class="sr-drawer__foot">
+    <button class="sr-btn sr-btn--ink" id="compareBtn" disabled>Compare 0 / 2</button>
+  </div>
+</dialog>
+
+<dialog class="sr-dialog sr-dialog--wide" id="compareDlg" aria-labelledby="compareTitle">
+  <div class="sr-drawer__head">
+    <p class="sr-label" id="compareTitle">Compare looks</p>
+    <button class="sr-sq" data-close aria-label="Close">&times;</button>
+  </div>
+  <div class="sr-compare" id="compareBody"></div>
+</dialog>
+
+<div class="sr-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/vendor/gsap.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
