@@ -1001,6 +1001,7 @@ body.index-open .nav { --nav-bg: var(--paper-hi) !important; --nav-fg: var(--ink
 .piece--3 { width: min(64rem, 92vw); }
 .piece--2 { width: min(56rem, 92vw); }
 .piece__imgs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: .75rem; margin-bottom: 1.5rem; }
+.piece__imgs--quad { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
 .piece__fig { margin: 0; background: #D5D5D1; }
 .piece__fig img { display: block; width: 100%; height: auto; }
 .piece__fig figcaption { display: flex; justify-content: space-between; gap: .5rem; padding: .55rem .7rem; background: #F2F2F0; color: var(--ink); font-family: var(--f-mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; }
