@@ -15,7 +15,7 @@ const CARD_TOP = "#B4B4B0", CARD_BOTTOM = "#9E9E9A";
 const INK = "#141414", MUTED = "#3B3B39";
 const ORDER = ["head", "outer", "top", "bottom", "feet", "acc"];
 /* Mockups share one drawing scale except the cap, which was drawn larger. */
-const SCALE = { head: 0.52 };
+const SCALE = { head: 0.52, acc: 0.68 };   // the tote is drawn at 9.6 px/cm, the garments at about 6.5
 /* Where the Detail view looks, as a fraction of the shot (x, y) and how close. */
 const DETAIL = { head: [0.5, 0.2, 1.8], top: [0.5, 0.2, 2.0], outer: [0.5, 0.2, 2.0], bottom: [0.5, 0.14, 1.8], feet: [0.5, 0.5, 1.6], acc: [0.5, 0.5, 1.6] };
 const SLOT_OF_FOCUS = { head: "head", torso: "top", legs: "bottom", feet: "feet" };
@@ -242,32 +242,42 @@ export class Lookboard {
       const it = this.items[s], sc = SCALE[s] || 1;
       return { s, it, w: it.front.naturalWidth * sc, h: it.front.naturalHeight * sc };
     });
+    // Worn pieces stack top to bottom; a bag is carried beside them at the hip.
+    const worn = parts.filter((p) => p.s !== "acc"), bag = parts.find((p) => p.s === "acc");
     let y = 0; const placed = [];
-    parts.forEach((p, i) => {
-      const prev = parts[i - 1];
+    worn.forEach((p, i) => {
+      const prev = worn[i - 1];
       if (prev) y += prev.s === "head" ? 18 : -Math.round(p.h * 0.03);
-      placed.push({ ...p, y });
+      placed.push({ ...p, y, dx: 0 });
       y += p.h;
       if (p.s === "top" || p.s === "outer") y -= p.h * 0.16;   // the hem sits over the waistband
     });
+    const stackW = worn.length ? Math.max(...worn.map((p) => p.w)) : 0;
+    if (bag) {
+      const hip = placed.find((p) => p.s === "bottom") || placed.find((p) => p.s === "top" || p.s === "outer");
+      const by = hip ? hip.y + (hip.s === "bottom" ? -bag.h * 0.12 : hip.h * 0.35) : 0;
+      // the bag's centre sits just past the outfit's right edge, overlapping it a little
+      placed.push({ ...bag, y: Math.max(0, by), dx: stackW ? stackW * 0.36 + bag.w * 0.36 : 0 });
+    }
     const totalH = placed.length ? Math.max(...placed.map((p) => p.y + p.h)) : 1;
-    const totalW = Math.max(...placed.map((p) => p.w));
+    const left = Math.min(...placed.map((p) => p.dx - p.w / 2)), right = Math.max(...placed.map((p) => p.dx + p.w / 2));
+    const totalW = right - left;
     const tagW = tags ? 150 : 0;
     const s = Math.min(box.h / totalH, (box.w - tagW * 2) / totalW, 1.6);
-    const cx = box.x + box.w / 2, oy = box.y + (box.h - totalH * s) / 2;
-    // Draw bottom-up so tops lie over trousers.
-    const drawOrder = [...placed].sort((a, b) => ORDER.indexOf(b.s) - ORDER.indexOf(a.s));
+    const cx = box.x + box.w / 2 - ((left + right) / 2) * s, oy = box.y + (box.h - totalH * s) / 2;
+    // Draw bottom-up so tops lie over trousers; the bag goes on top of everything.
+    const drawOrder = [...placed].sort((a, b) => (a.s === "acc") - (b.s === "acc") || ORDER.indexOf(b.s) - ORDER.indexOf(a.s));
     const rects = {};
     for (const p of drawOrder) {
-      const w = p.w * s, h = p.h * s, X = cx - w / 2, Y = oy + p.y * s;
+      const w = p.w * s, h = p.h * s, X = cx + p.dx * s - w / 2, Y = oy + p.y * s;
       this._shot(x, p.it.front, X, Y, w, h);
       rects[p.s] = { X, Y, w, h };
     }
     if (tags) placed.forEach((p, i) => {
       const R = rects[p.s], it = p.it;
-      const side = i % 2 ? -1 : 1;
-      const ax = side > 0 ? R.X + R.w * 0.86 : R.X + R.w * 0.14, ay = R.Y + R.h * (p.s === "bottom" ? 0.3 : 0.4);
-      const tx = side > 0 ? cx + (totalW * s) / 2 + 28 : cx - (totalW * s) / 2 - 28;
+      const side = p.s === "acc" ? 1 : i % 2 ? -1 : 1;
+      const ax = side > 0 ? R.X + R.w * 0.86 : R.X + R.w * 0.14, ay = R.Y + R.h * (p.s === "bottom" ? 0.3 : p.s === "acc" ? 0.62 : 0.4);
+      const tx = side > 0 ? cx + right * s + 28 : cx + left * s - 28;
       this._tag(x, ax, ay, tx, ay, side, `${it.product.no} ${it.product.name.replace(/^The /, "")}`, `${it.colour.name} · ${it.colour.code}`);
     });
   }

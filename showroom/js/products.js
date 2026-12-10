@@ -15,7 +15,7 @@
 
 const IMG = "../assets/img/mock/";
 
-export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 7 };
+export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 9 };
 
 /* `slot` decides what replaces what: one garment per slot. */
 export const CATEGORIES = [
@@ -24,7 +24,7 @@ export const CATEGORIES = [
   { id: "outerwear",   label: "Outerwear",   slot: "outer",  focus: "torso", empty: "Issue 01 has no outerwear. Jackets and overshirts appear here once they are designed." },
   { id: "bottoms",     label: "Bottoms",     slot: "bottom", focus: "legs",  empty: "" },
   { id: "footwear",    label: "Footwear",    slot: "feet",   focus: "feet",  empty: "Moth Rogues does not make footwear yet. Shoes appear here once they exist." },
-  { id: "accessories", label: "Accessories", slot: "acc",    focus: "torso", empty: "No accessories in Issue 01. Bags, socks and small goods appear here once they are designed." },
+  { id: "accessories", label: "Accessories", slot: "acc",    focus: "torso", empty: "No accessories yet." },
 ];
 
 /* Shown wherever the brand book leaves a field open. */
@@ -45,9 +45,9 @@ export const PRODUCTS = [
     spec: ["280 gsm", "Regular fit", "Straight body", "Branding: none"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "carbon", name: "Carbon", hex: "#3D3B37", code: "MR-T01-CRB", images: [IMG + "tee-carbon.webp?v=5"] },
-      { id: "cream",  name: "Cream",  hex: "#E8DCC2", code: "MR-T01-CRM", images: [IMG + "tee-cream.webp?v=5"] },
-      { id: "coffee", name: "Coffee", hex: "#7D604E", code: "MR-T01-COF", images: [IMG + "tee-coffee.webp?v=5"] },
+      { id: "carbon", name: "Carbon", hex: "#3D3B37", code: "MR-T01-CRB", images: [IMG + "tee-carbon.webp?v=6"] },
+      { id: "cream",  name: "Cream",  hex: "#E8DCC2", code: "MR-T01-CRM", images: [IMG + "tee-cream.webp?v=6"] },
+      { id: "coffee", name: "Coffee", hex: "#7D604E", code: "MR-T01-COF", images: [IMG + "tee-coffee.webp?v=6"] },
     ],
   },
   {
@@ -60,8 +60,8 @@ export const PRODUCTS = [
     spec: ["260 gsm", "Even 12 mm stripe or mixed widths", "Signature at the back neck"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=5", IMG + "stripe-navy-back.webp?v=5"] },
-      { id: "coffee", name: "Coffee",      hex: "#6B4B31", hex2: "#E9DFC7", code: "MR-T02-COF", images: [IMG + "stripe-coffee.webp?v=5", IMG + "stripe-coffee-back.webp?v=5"] },
+      { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=6", IMG + "stripe-navy-back.webp?v=6"] },
+      { id: "coffee", name: "Coffee",      hex: "#6B4B31", hex2: "#E9DFC7", code: "MR-T02-COF", images: [IMG + "stripe-coffee.webp?v=6", IMG + "stripe-coffee-back.webp?v=6"] },
     ],
   },
   {
@@ -74,8 +74,9 @@ export const PRODUCTS = [
     spec: ["260 gsm jersey", "Knitted collar", "Regular fit"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "carbon", name: "Carbon", hex: "#3C3B37", hex2: "#E9E3D3", code: "MR-P01-CRB", images: [IMG + "polo-carbon.webp?v=5"] },
-      { id: "stone", name: "Stone / Warm Yellow", hex: "#6B6A64", hex2: "#E0B44C", code: "MR-P01-STN", images: [IMG + "polo-stone.webp?v=5"] },
+      { id: "carbon", name: "Carbon", hex: "#3C3B37", hex2: "#E9E3D3", code: "MR-P01-CRB", images: [IMG + "polo-carbon.webp?v=6"] },
+      { id: "stone", name: "Stone / Warm Yellow", hex: "#6B6A64", hex2: "#E0B44C", code: "MR-P01-STN", images: [IMG + "polo-stone.webp?v=6"] },
+      { id: "burgundy", name: "Burgundy / Black", hex: "#5D2431", hex2: "#262624", code: "MR-P01-BUR", images: [IMG + "polo-burgundy.webp?v=6"] },
     ],
   },
   {
@@ -88,7 +89,7 @@ export const PRODUCTS = [
     spec: ["240 gsm cotton", "Tonal horn buttons", "Black only"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=5", IMG + "henley-back.webp?v=5"] },
+      { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=6", IMG + "henley-back.webp?v=6"] },
     ],
   },
   {
@@ -101,7 +102,7 @@ export const PRODUCTS = [
     spec: ["Cream", "Carbon and ash ink", "Stamp texture", "Upper back"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-T03-RND", images: [IMG + "roundel-front.webp?v=5", IMG + "roundel-back.webp?v=5"] },
+      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-T03-RND", images: [IMG + "roundel-front.webp?v=6", IMG + "roundel-back.webp?v=6"] },
     ],
   },
   {
@@ -114,9 +115,9 @@ export const PRODUCTS = [
     spec: ["Signature tone on tone on the coin pocket", "Even fade, no wash marks"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=5"] },
-      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=5"] },
-      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=5"] },
+      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=6"] },
+      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=6"] },
+      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=6"] },
     ],
   },
   {
@@ -129,7 +130,35 @@ export const PRODUCTS = [
     spec: ["Washed ash", "Graphite thread signature", "Metal buckle strap"],
     price: UNSET.price, sizes: ["One size"],
     colours: [
-      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=5", IMG + "cap-back.webp?v=5"] },
+      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=6", IMG + "cap-back.webp?v=6"] },
+    ],
+  },
+  {
+    id: "camp-shirt",
+    no: "08",
+    name: "The Camp Shirt",
+    category: "tops",
+    line: "Summer shirt",
+    description: "A short-sleeve summer shirt in crisp cotton poplin. Boxy and slightly cropped, with an open camp collar, one chest pocket and four buttons. The signature sits tone on tone below the back neck.",
+    spec: ["100% cotton poplin", "Camp collar", "Signature at the back neck"],
+    price: UNSET.price, sizes: UNSET.sizes,
+    colours: [
+      { id: "white", name: "Off-White", hex: "#EDEBE4", code: "MR-S01-WHT", images: [IMG + "camp-white-front.webp?v=6", IMG + "camp-white-back.webp?v=6"] },
+      { id: "sky",   name: "Sky",       hex: "#A9BFD0", code: "MR-S01-SKY", images: [IMG + "camp-sky-front.webp?v=6", IMG + "camp-sky-back.webp?v=6"] },
+      { id: "black", name: "Black",     hex: "#2B2B29", code: "MR-S01-BLK", images: [IMG + "camp-black-front.webp?v=6", IMG + "camp-black-back.webp?v=6"] },
+    ],
+  },
+  {
+    id: "tote",
+    no: "09",
+    name: "The Tote",
+    category: "accessories",
+    line: "Objects",
+    description: "A heavy ecru canvas tote, long enough to carry over the shoulder, with MOTH ROGUES set small across the front. Plain back.",
+    spec: ["12 oz cotton canvas", "38 × 42 cm, 26 cm drop", "Box-stitched handles"],
+    price: UNSET.price, sizes: ["One size"],
+    colours: [
+      { id: "ecru", name: "Ecru", hex: "#E2DBC7", code: "MR-A02-ECR", images: [IMG + "tote-front.webp?v=7", IMG + "tote-back.webp?v=7"] },
     ],
   },
 ];
