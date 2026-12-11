@@ -2,7 +2,7 @@
  * Moth Rogues showroom: product data.
  *
  * Everything here comes from the brand book (Issue 01 "Downtown"), cut to the
- * five pieces of the first drop. The full ten-piece list is kept in
+ * six pieces of the first drop. The full ten-piece list is kept in
  * js/archive/products-issue01-full.js.
  * Fields the brand book does not settle are left as `null` and the
  * interface shows them as "to be confirmed". Never fill them with guesses.
@@ -17,7 +17,7 @@
 
 const IMG = "../assets/img/mock/";
 
-export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 5 };
+export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 6 };
 
 /* `slot` decides what replaces what: one garment per slot. */
 const ALL_CATEGORIES = [
@@ -79,8 +79,22 @@ export const PRODUCTS = [
     ],
   },
   {
-    id: "stripe-shirt",
+    id: "henley",
     no: "04",
+    name: "The Henley",
+    category: "tops",
+    line: "Summer henley",
+    description: "Short-sleeved for summer, in a regular fit, with a three-button placket and rib bands on the sleeves. In black and cream. A small tonal signature sits below the back neck.",
+    spec: ["240 gsm cotton", "Tonal horn buttons", "Black and cream"],
+    price: UNSET.price, sizes: ["S", "M", "L"],
+    colours: [
+      { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=6", IMG + "henley-back.webp?v=6"] },
+      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-L01-CRM", images: [IMG + "henley-cream-front.webp?v=1", IMG + "henley-cream-back.webp?v=1"] },
+    ],
+  },
+  {
+    id: "stripe-shirt",
+    no: "05",
     name: "The Stripe Shirt",
     category: "tops",
     line: "Shirt",
@@ -95,7 +109,7 @@ export const PRODUCTS = [
 
   {
     id: "downtown-baggy",
-    no: "05",
+    no: "06",
     name: "The Downtown Straight",
     category: "bottoms",
     line: "Denim",
