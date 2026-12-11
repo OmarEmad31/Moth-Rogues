@@ -13,6 +13,8 @@
  *      (front first, then back if one is drawn).
  *   3. Run showroom/tools/shots/cutout.py so the stage gets a cut-out shot
  *      of every image in showroom/assets/shots/.
+ *   4. Bump the ?v= version on the module imports (showroom/index.html,
+ *      js/app.js, js/outfit.js) so browsers load the new list, not a cached one.
  */
 
 const IMG = "../assets/img/mock/";
@@ -89,7 +91,7 @@ export const PRODUCTS = [
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
       { id: "black", name: "Black", hex: "#242423", code: "MR-L01-BLK", images: [IMG + "henley-front.webp?v=6", IMG + "henley-back.webp?v=6"] },
-      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-L01-CRM", images: [IMG + "henley-cream-front.webp?v=1", IMG + "henley-cream-back.webp?v=1"] },
+      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-L01-CRM", images: [IMG + "henley-cream-front.webp?v=2", IMG + "henley-cream-back.webp?v=2"] },
     ],
   },
   {
