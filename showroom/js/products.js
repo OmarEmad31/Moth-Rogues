@@ -63,7 +63,7 @@ export const PRODUCTS = [
     spec: ["Black cotton, garment-washed", "Off-white, black and tobacco ink", "Back print", "The Square fit"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "black", name: "Washed Black", hex: "#232322", code: "MR-T03-GHT", images: [IMG + "grand-hotel-back.webp?v=blk1", IMG + "grand-hotel-front.webp?v=blk1"] },
+      { id: "black", name: "Washed Black", hex: "#232322", code: "MR-T03-GHT", images: [IMG + "grand-hotel-back.webp?v=blk2", IMG + "grand-hotel-front.webp?v=blk2"] },
     ],
   },
   {
@@ -95,37 +95,8 @@ export const PRODUCTS = [
     ],
   },
   {
-    id: "stripe-shirt",
-    no: "05",
-    name: "The Stripe Shirt",
-    category: "tops",
-    line: "Shirt",
-    description: "A long-sleeve cotton shirt in a classic vertical stripe, made to wear open over a tee or buttoned up. Boxy, with a button-down collar on a stand, five buttons, a clean front with no pocket and buttoned cuffs. The signature sits tone on tone below the back neck. Washed once before sale, so it is soft from the first wear.",
-    spec: ["100% cotton stripe, pre-washed", "Boxy, dropped shoulder", "Button-down collar, no pocket", "Signature at the back neck"],
-    price: UNSET.price, sizes: UNSET.sizes,
-    colours: [
-      { id: "sky", name: "Sky Bengal", hex: "#7FA3C6", hex2: "#F4F4F0", code: "MR-S02-SKY", images: [IMG + "shirt-sky-front.webp?v=sq1", IMG + "shirt-sky-back.webp?v=sq1"] },
-      { id: "sand", name: "Sand Stripe", hex: "#9A7856", hex2: "#F1EBDD", code: "MR-S02-SND", images: [IMG + "shirt-sand-front.webp?v=sq1", IMG + "shirt-sand-back.webp?v=sq1"] },
-    ],
-  },
-
-  {
-    id: "work-shirt",
-    no: "06",
-    name: "The Work Shirt",
-    category: "tops",
-    line: "Shirt",
-    description: "A short-sleeve twill work shirt with a full metal zip, a contrast spread collar and one flap chest pocket. No print and no logo: a classic, cut boxy in The Square and garment-washed. Black with a tobacco collar for the night, cream with an ink collar for the day. The signature sits tone on tone below the back neck.",
-    spec: ["Cotton twill, garment-washed", "The Square fit", "Full metal zip, contrast collar", "One flap chest pocket"],
-    price: UNSET.price, sizes: UNSET.sizes,
-    colours: [
-      { id: "black", name: "Black / Tobacco", hex: "#262625", hex2: "#6E4F38", code: "MR-S03-BLK", images: [IMG + "work-shirt-black-front.webp?v=1", IMG + "work-shirt-black-back.webp?v=1"] },
-      { id: "cream", name: "Cream / Ink",     hex: "#E6DFCF", hex2: "#262625", code: "MR-S03-CRM", images: [IMG + "work-shirt-cream-front.webp?v=1", IMG + "work-shirt-cream-back.webp?v=1"] },
-    ],
-  },
-  {
     id: "downtown-baggy",
-    no: "07",
+    no: "05",
     name: "The Downtown Straight",
     category: "bottoms",
     line: "Denim",
