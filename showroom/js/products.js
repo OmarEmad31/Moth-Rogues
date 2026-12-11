@@ -78,6 +78,7 @@ export const PRODUCTS = [
     colours: [
       { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=sq1", IMG + "stripe-navy-back.webp?v=sq1"] },
       { id: "sunset", name: "Sunset",      hex: "#A85A22", hex2: "#EDDDC4", code: "MR-T02-SUN", images: [IMG + "stripe-sunset.webp?v=sq1", IMG + "stripe-sunset-back.webp?v=sq1"] },
+      { id: "charcoal", name: "Charcoal", hex: "#33332F", hex2: "#1F1F1E", code: "MR-T02-CHR", images: [IMG + "stripe-charcoal.webp?v=1", IMG + "stripe-charcoal-back.webp?v=1"] },
     ],
   },
   {

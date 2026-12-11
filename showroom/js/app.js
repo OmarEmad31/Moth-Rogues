@@ -1,6 +1,6 @@
-import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261211f";
-import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261211f";
-import { Lookboard } from "./lookboard.js?v=20261211f";
+import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261211g";
+import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261211g";
+import { Lookboard } from "./lookboard.js?v=20261211g";
 
 /*
  * Showroom interface: catalogue rail, product-shot stage, piece details,
