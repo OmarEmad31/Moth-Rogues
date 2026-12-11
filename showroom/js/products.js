@@ -110,8 +110,22 @@ export const PRODUCTS = [
   },
 
   {
-    id: "downtown-baggy",
+    id: "work-shirt",
     no: "06",
+    name: "The Work Shirt",
+    category: "tops",
+    line: "Shirt",
+    description: "A short-sleeve twill work shirt with a full metal zip, a contrast spread collar and one flap chest pocket. No print and no logo: a classic, cut boxy in The Square and garment-washed. Black with a tobacco collar for the night, cream with an ink collar for the day. The signature sits tone on tone below the back neck.",
+    spec: ["Cotton twill, garment-washed", "The Square fit", "Full metal zip, contrast collar", "One flap chest pocket"],
+    price: UNSET.price, sizes: UNSET.sizes,
+    colours: [
+      { id: "black", name: "Black / Tobacco", hex: "#262625", hex2: "#6E4F38", code: "MR-S03-BLK", images: [IMG + "work-shirt-black-front.webp?v=1", IMG + "work-shirt-black-back.webp?v=1"] },
+      { id: "cream", name: "Cream / Ink",     hex: "#E6DFCF", hex2: "#262625", code: "MR-S03-CRM", images: [IMG + "work-shirt-cream-front.webp?v=1", IMG + "work-shirt-cream-back.webp?v=1"] },
+    ],
+  },
+  {
+    id: "downtown-baggy",
+    no: "07",
     name: "The Downtown Straight",
     category: "bottoms",
     line: "Denim",
