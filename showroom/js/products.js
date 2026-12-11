@@ -76,7 +76,7 @@ export const PRODUCTS = [
     spec: ["260 gsm, garment-washed", "The Square fit", "Even 12 mm stripe or mixed widths", "Signature at the back neck"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=sq1", IMG + "stripe-navy-back.webp?v=sq1"] },
+      { id: "navy",   name: "Navy / White", hex: "#1E2A47", hex2: "#EDEBE4", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=nw1", IMG + "stripe-navy-back.webp?v=nw1"] },
       { id: "tobacco", name: "Tobacco",    hex: "#4F3A2C", hex2: "#E6DECD", code: "MR-T02-TOB", images: [IMG + "stripe-tobacco.webp?v=1", IMG + "stripe-tobacco-back.webp?v=1"] },
     ],
   },
