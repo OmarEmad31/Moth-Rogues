@@ -11,8 +11,8 @@
  * was never drawn, its button is disabled instead.
  */
 
-const CARD_TOP = "#C9D6E3", CARD_BOTTOM = "#B9CADA";
-const INK = "#1C2846", MUTED = "#4A5570";
+const CARD_TOP = "#C4C4C0", CARD_BOTTOM = "#ABABA7";
+const INK = "#1D1D1C", MUTED = "#585855";
 const ORDER = ["head", "outer", "top", "bottom", "feet", "acc"];
 /* Mockups share one drawing scale except the cap, which was drawn larger. */
 const SCALE = { head: 0.52, acc: 0.68 };   // the tote is drawn at 9.6 px/cm, the garments at about 6.5

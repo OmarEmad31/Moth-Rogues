@@ -59,11 +59,11 @@ export const PRODUCTS = [
     name: "The Grand Hotel Tee",
     category: "tops",
     line: "Graphic tee",
-    description: "Sky blue, with an old hotel-sticker oval printed on the back: GRAND HOTEL, a large amber moth, Moth Rogues in italic and OPEN FROM SUNSET · SINCE 2027. A small navy moth sits on the chest. The Square fit, garment-washed, so the print looks a summer old from day one.",
-    spec: ["Sky blue cotton, garment-washed", "Navy, cream and amber ink", "Back print", "The Square fit"],
+    description: "Washed black, with an old hotel-sticker oval printed on the back like a paper label: an off-white oval holding GRAND HOTEL, a large tobacco moth, Moth Rogues in italic and OPEN FROM SUNSET · SINCE 2027. A small off-white moth sits on the chest. The Square fit, garment-washed, so the print looks a summer old from day one.",
+    spec: ["Black cotton, garment-washed", "Off-white, black and tobacco ink", "Back print", "The Square fit"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "sky", name: "Sky", hex: "#AFC6DB", code: "MR-T03-GHT", images: [IMG + "grand-hotel-back.webp?v=sq1", IMG + "grand-hotel-front.webp?v=sq1"] },
+      { id: "black", name: "Washed Black", hex: "#232322", code: "MR-T03-GHT", images: [IMG + "grand-hotel-back.webp?v=blk1", IMG + "grand-hotel-front.webp?v=blk1"] },
     ],
   },
   {
@@ -77,7 +77,7 @@ export const PRODUCTS = [
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
       { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=sq1", IMG + "stripe-navy-back.webp?v=sq1"] },
-      { id: "sunset", name: "Sunset",      hex: "#A85A22", hex2: "#EDDDC4", code: "MR-T02-SUN", images: [IMG + "stripe-sunset.webp?v=sq1", IMG + "stripe-sunset-back.webp?v=sq1"] },
+      { id: "tobacco", name: "Tobacco",    hex: "#4F3A2C", hex2: "#E6DECD", code: "MR-T02-TOB", images: [IMG + "stripe-tobacco.webp?v=1", IMG + "stripe-tobacco-back.webp?v=1"] },
       { id: "charcoal", name: "Charcoal", hex: "#33332F", hex2: "#1F1F1E", code: "MR-T02-CHR", images: [IMG + "stripe-charcoal.webp?v=1", IMG + "stripe-charcoal-back.webp?v=1"] },
     ],
   },
@@ -87,13 +87,11 @@ export const PRODUCTS = [
     name: "The Henley",
     category: "tops",
     line: "Waffle henley",
-    description: "Short-sleeved for summer, in a light waffle knit, with a smooth three-button placket, collar band and sleeve bands. In black, stone and slate. A small tonal signature sits below the back neck. Garment-washed for soft colour, cut in The Square.",
+    description: "Short-sleeved for summer, in a light waffle knit, with a smooth three-button placket, collar band and sleeve bands. In black only. A small tonal signature sits below the back neck. Garment-washed for soft colour, cut in The Square.",
     spec: ["Cotton waffle knit, garment-washed", "The Square fit", "Smooth placket and bands", "Tonal buttons"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
       { id: "black", name: "Black", hex: "#2A2A29", code: "MR-L01-BLK", images: [IMG + "henley-waffle-black-front.webp?v=sq1", IMG + "henley-waffle-black-back.webp?v=sq1"] },
-      { id: "stone", name: "Stone", hex: "#D0CAC9", code: "MR-L01-STN", images: [IMG + "henley-waffle-stone-front.webp?v=sq1", IMG + "henley-waffle-stone-back.webp?v=sq1"] },
-      { id: "slate", name: "Slate", hex: "#525D6F", code: "MR-L01-SLT", images: [IMG + "henley-waffle-slate-front.webp?v=sq1", IMG + "henley-waffle-slate-back.webp?v=sq1"] },
     ],
   },
   {

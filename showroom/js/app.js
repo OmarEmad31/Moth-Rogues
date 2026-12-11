@@ -1,6 +1,6 @@
-import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261211g";
-import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261211g";
-import { Lookboard } from "./lookboard.js?v=20261211g";
+import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261212a";
+import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261212a";
+import { Lookboard } from "./lookboard.js?v=20261212a";
 
 /*
  * Showroom interface: catalogue rail, product-shot stage, piece details,
@@ -168,7 +168,7 @@ function renderSlots(changed = []) {
   $("#tabCount").textContent = n;
   changed.forEach((s) => anim((g) => {
     const el = $(`.sr-slot[data-slot="${s}"] .sr-slot__btn`);
-    if (el) g.fromTo(el, { backgroundColor: "#EEECE6" }, { backgroundColor: "rgba(238,236,230,0)", duration: 1.1, ease: "power2.out", clearProps: "backgroundColor" });
+    if (el) g.fromTo(el, { backgroundColor: "#ECECE9" }, { backgroundColor: "rgba(238,236,230,0)", duration: 1.1, ease: "power2.out", clearProps: "backgroundColor" });
   }));
 }
 
@@ -302,9 +302,9 @@ function exportImage() {
   shot.onload = () => {
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const x = c.getContext("2d");
-    x.fillStyle = "#DEDBD2"; x.fillRect(0, 0, W, H);
+    x.fillStyle = "#D8D8D4"; x.fillRect(0, 0, W, H);
     x.drawImage(shot, 0, 0, W, H - band);
-    x.fillStyle = "#1C2846"; x.fillRect(60, H - band, W - 120, 3);
+    x.fillStyle = "#1D1D1C"; x.fillRect(60, H - band, W - 120, 3);
     x.font = `128px "Herr Von Muellerhoff", cursive`; x.textBaseline = "alphabetic";
     x.fillText("moth rogues", 60, H - 70);
     x.font = `700 22px "Archivo", sans-serif`;
