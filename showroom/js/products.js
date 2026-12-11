@@ -144,8 +144,8 @@ export const PRODUCTS = [
     price: UNSET.price, sizes: UNSET.sizes,
     colours: [
       { id: "charcoal", name: "Charcoal Check", hex: "#5C5C59", hex2: "#161615", code: "MR-S01-CHR", images: [IMG + "check-charcoal-front.webp?v=6", IMG + "check-charcoal-back.webp?v=6"] },
-      { id: "olive", name: "Olive Check", hex: "#4F5A3F", hex2: "#D8D5C2", code: "MR-S01-OLV", images: [IMG + "check-olive-front.webp?v=6", IMG + "check-olive-back.webp?v=6"] },
-      { id: "slate", name: "Slate Check", hex: "#47506B", hex2: "#E4E6EA", code: "MR-S01-SLT", images: [IMG + "check-slate-front.webp?v=6", IMG + "check-slate-back.webp?v=6"] },
+      { id: "olive", name: "Olive Check", hex: "#5C6148", hex2: "#2E3624", code: "MR-S01-OLV", images: [IMG + "check-olive-front.webp?v=7", IMG + "check-olive-back.webp?v=7"] },
+      { id: "slate", name: "Slate Check", hex: "#5A637E", hex2: "#232A3B", code: "MR-S01-SLT", images: [IMG + "check-slate-front.webp?v=7", IMG + "check-slate-back.webp?v=7"] },
     ],
   },
   {
