@@ -1,6 +1,6 @@
-import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261211e";
-import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261211e";
-import { Lookboard } from "./lookboard.js?v=20261211e";
+import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261211f";
+import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261211f";
+import { Lookboard } from "./lookboard.js?v=20261211f";
 
 /*
  * Showroom interface: catalogue rail, product-shot stage, piece details,
@@ -168,7 +168,7 @@ function renderSlots(changed = []) {
   $("#tabCount").textContent = n;
   changed.forEach((s) => anim((g) => {
     const el = $(`.sr-slot[data-slot="${s}"] .sr-slot__btn`);
-    if (el) g.fromTo(el, { backgroundColor: "#F2F2F0" }, { backgroundColor: "rgba(242,242,240,0)", duration: 1.1, ease: "power2.out", clearProps: "backgroundColor" });
+    if (el) g.fromTo(el, { backgroundColor: "#EEECE6" }, { backgroundColor: "rgba(238,236,230,0)", duration: 1.1, ease: "power2.out", clearProps: "backgroundColor" });
   }));
 }
 
@@ -302,16 +302,16 @@ function exportImage() {
   shot.onload = () => {
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const x = c.getContext("2d");
-    x.fillStyle = "#E4E4E1"; x.fillRect(0, 0, W, H);
+    x.fillStyle = "#DEDBD2"; x.fillRect(0, 0, W, H);
     x.drawImage(shot, 0, 0, W, H - band);
-    x.fillStyle = "#141414"; x.fillRect(60, H - band, W - 120, 3);
+    x.fillStyle = "#1C2846"; x.fillRect(60, H - band, W - 120, 3);
     x.font = `128px "Herr Von Muellerhoff", cursive`; x.textBaseline = "alphabetic";
     x.fillText("moth rogues", 60, H - 70);
-    x.font = `700 22px "Courier Prime", monospace`;
+    x.font = `700 22px "Archivo", sans-serif`;
     x.textAlign = "right";
     const lines = [ui.lookName !== "Unsaved" ? ui.lookName.toUpperCase() : `${COLLECTION.issue} “${COLLECTION.title}”`.toUpperCase(), ...piecesText(outfit.items)];
     lines.slice(0, 6).forEach((t, i) => {
-      x.font = i ? `400 21px "Courier Prime", monospace` : `700 22px "Courier Prime", monospace`;
+      x.font = i ? `400 21px "Archivo", sans-serif` : `700 22px "Archivo", sans-serif`;
       x.fillText(t, W - 60, H - band + 60 + i * 32);
     });
     const a = document.createElement("a");
@@ -408,7 +408,7 @@ async function boot() {
   bind();
   progress(0.15, "Loading type");
 
-  try { await Promise.race([Promise.all(['40px "Herr Von Muellerhoff"', '500 20px "Schibsted Grotesk"', '700 16px "Courier Prime"'].map((f) => document.fonts.load(f))), new Promise((r) => setTimeout(r, 3500))]); }
+  try { await Promise.race([Promise.all(['40px "Herr Von Muellerhoff"', '500 20px "Archivo"', '700 16px "Archivo"'].map((f) => document.fonts.load(f))), new Promise((r) => setTimeout(r, 3500))]); }
   catch { /* fall back to system fonts */ }
   progress(0.35, "Setting the card");
 

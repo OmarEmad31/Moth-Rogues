@@ -1,7 +1,7 @@
 /*
  * Moth Rogues showroom: product data.
  *
- * Everything here comes from the brand book (Issue 01 "Downtown"), cut to the
+ * Everything here comes from the brand book (Issue 01 "Check-In"), cut to the
  * six pieces of the first drop. The full ten-piece list is kept in
  * js/archive/products-issue01-full.js.
  * Fields the brand book does not settle are left as `null` and the
@@ -19,7 +19,7 @@
 
 const IMG = "../assets/img/mock/";
 
-export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 6 };
+export const COLLECTION = { issue: "Issue 01", title: "Check-In", total: 6 };
 
 /* `slot` decides what replaces what: one garment per slot. */
 const ALL_CATEGORIES = [

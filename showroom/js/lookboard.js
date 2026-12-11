@@ -11,8 +11,8 @@
  * was never drawn, its button is disabled instead.
  */
 
-const CARD_TOP = "#B4B4B0", CARD_BOTTOM = "#9E9E9A";
-const INK = "#141414", MUTED = "#3B3B39";
+const CARD_TOP = "#C9D6E3", CARD_BOTTOM = "#B9CADA";
+const INK = "#1C2846", MUTED = "#4A5570";
 const ORDER = ["head", "outer", "top", "bottom", "feet", "acc"];
 /* Mockups share one drawing scale except the cap, which was drawn larger. */
 const SCALE = { head: 0.52, acc: 0.68 };   // the tote is drawn at 9.6 px/cm, the garments at about 6.5
@@ -222,7 +222,7 @@ export class Lookboard {
     const slots = ORDER.filter((s) => this.items[s]);
     if (!slots.length) {
       x.fillStyle = MUTED; x.textAlign = "center";
-      x.font = `700 12px "Courier Prime", monospace`;
+      x.font = `700 12px "Archivo", sans-serif`;
       x.fillText("PICK A PIECE TO START A LOOK", W / 2, H / 2);
       x.restore(); return;
     }
@@ -298,7 +298,7 @@ export class Lookboard {
     this._shot(x, im, X, Y, w, h);
     if (tags || view !== "detail") {
       x.fillStyle = INK; x.textAlign = "center";
-      x.font = `700 11px "Courier Prime", monospace`;
+      x.font = `700 11px "Archivo", sans-serif`;
       const label = { front: "FRONT", back: "BACK", detail: "DETAIL" }[view];
       x.fillText(`${it.product.name.toUpperCase()}  ·  ${it.colour.name.toUpperCase()}  ·  ${label}`, box.x + box.w / 2, box.y + box.h + 22);
     }
@@ -320,8 +320,8 @@ export class Lookboard {
     x.beginPath(); x.arc(ax, ay, 2.5, 0, Math.PI * 2); x.fillStyle = INK; x.fill();
     x.beginPath(); x.moveTo(ax, ay); x.lineTo(tx - side * 6, ty); x.stroke();
     x.textAlign = side > 0 ? "left" : "right";
-    x.font = `700 11px "Courier Prime", monospace`; x.fillText(a.toUpperCase(), tx, ty - 3);
-    x.font = `400 11px "Courier Prime", monospace`; x.fillStyle = MUTED; x.fillText(b.toUpperCase(), tx, ty + 12);
+    x.font = `700 11px "Archivo", sans-serif`; x.fillText(a.toUpperCase(), tx, ty - 3);
+    x.font = `400 11px "Archivo", sans-serif`; x.fillStyle = MUTED; x.fillText(b.toUpperCase(), tx, ty + 12);
     x.restore();
   }
 }
