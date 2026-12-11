@@ -894,6 +894,7 @@ body.index-open .nav { --nav-bg: var(--paper-hi) !important; --nav-fg: var(--ink
 .flow__list span { display: block; max-width: 26ch; }
 .comm__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 4vw, 3rem); }
 .comm__cols p { max-width: 38ch; }
+.comm__cols + .comm__cols { margin-top: clamp(2.5rem, 6vw, 4.5rem); }
 
 /* logo additions */
 .logo-tile--light { background: var(--paper-hi); }
