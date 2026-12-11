@@ -10,8 +10,8 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css?v=20261211h">
 </head>
 <body class="is-loading">
 
@@ -68,29 +68,22 @@
 <main id="main">
 
 <!-- ============ COVER ============ -->
-<section class="cover field-ink" id="top" data-chapter="00" data-name="Cover">
+<section class="cover field-sky" id="top" data-chapter="00" data-name="Cover">
   <div class="cover__stamp stamp">Brand Book · Vol. 0 · Preliminary · For founder review</div>
 
-  <div class="cover__prints">
-    <figure class="print cover__p cover__p--a">
-      <img src="assets/img/saint-pink.webp" alt="Portrait of a young man in a black hoodie" width="935" height="1400" fetchpriority="high">
-    </figure>
-    <figure class="print cover__p cover__p--b">
-      <img src="assets/img/saint-curls.webp" alt="Young woman with curly hair and a cap on a city street" width="928" height="1400" fetchpriority="high">
-    </figure>
-    <figure class="print cover__p cover__p--c">
-      <img src="assets/img/saint-hood.webp" alt="Young man in sunglasses and a grey hoodie leaning on a wall" width="933" height="1400">
-    </figure>
+  <div class="cover__seal">
+    <p class="seal__k">Grand Hotel</p>
+    <h1 class="wordmark" aria-label="Moth Rogues">
+      <span class="wordmark__row" aria-hidden="true">moth</span>
+      <span class="wordmark__row" aria-hidden="true">rogues</span>
+    </h1>
+    <svg class="seal__moth" viewBox="0 0 200 200" aria-hidden="true"><use href="#moth"/></svg>
+    <p class="seal__l">Open from sunset · Since 2027</p>
   </div>
-
-  <h1 class="wordmark" aria-label="Moth Rogues">
-    <span class="wordmark__row" aria-hidden="true">moth</span>
-    <span class="wordmark__row" aria-hidden="true">rogues</span>
-  </h1>
 
   <div class="cover__foot">
     <p class="cover__tag">Drawn to the light.</p>
-    <p class="cover__lede">Everyday clothes from Cairo, and the people who come out in them when the heat drops. This book sets out who we are, what we make and how we bring people together.</p>
+    <p class="cover__lede">Everyday clothes from Cairo, made for summer evenings. This book sets out how the brand looks, what it makes and how it speaks.</p>
     <a class="btn btn--light" href="#contents">Read the book <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m0 0-6-6m6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
   </div>
 </section>
@@ -100,13 +93,13 @@
   <div class="contents__grid">
     <h2 class="contents__h">Contents</h2>
     <ol class="contents__list">
-      <li><a href="#introduction"><span>01</span><b>Introduction</b><i>Concept, ambition, creative direction</i></a></li>
-      <li><a href="#philosophy"><span>02</span><b>Philosophy</b><i>Mission, vision, values, manifesto</i></a></li>
-      <li><a href="#positioning"><span>03</span><b>Positioning</b><i>Market, audience, differentiation</i></a></li>
-      <li><a href="#community"><span>04</span><b>Community</b><i>The Moths: rituals and membership</i></a></li>
-      <li><a href="#identity"><span>05</span><b>Visual Identity</b><i>Logo, colour, type, photography</i></a></li>
-      <li><a href="#product"><span>06</span><b>Product</b><i>Aesthetic, fabrics, Issue 01</i></a></li>
-      <li><a href="#communication"><span>07</span><b>Communication</b><i>Voice, content, campaigns</i></a></li>
+      <li><a href="#identity"><span>01</span><b>Visual Identity</b><i>Logo, the hotel, colour, type, photography</i></a></li>
+      <li><a href="#product"><span>02</span><b>Product</b><i>Aesthetic, fabrics, Issue 01</i></a></li>
+      <li><a href="#introduction"><span>03</span><b>The Idea</b><i>Concept, ambition, creative direction</i></a></li>
+      <li><a href="#philosophy"><span>04</span><b>Philosophy</b><i>Mission, vision, values, manifesto</i></a></li>
+      <li><a href="#positioning"><span>05</span><b>Positioning</b><i>Market, audience, differentiation</i></a></li>
+      <li><a href="#communication"><span>06</span><b>Communication</b><i>Voice, content, campaigns</i></a></li>
+      <li><a href="#community"><span>07</span><b>Community</b><i>The Moths: evenings and membership</i></a></li>
       <li><a href="#experience"><span>08</span><b>Experience</b><i>Packaging, website, retail</i></a></li>
       <li><a href="#future"><span>09</span><b>Future</b><i>Ambition and evolution</i></a></li>
       <li><a href="#ledger"><span>—</span><b>Decisions Ledger</b><i>Assumptions and approvals</i></a></li>
@@ -114,214 +107,15 @@
   </div>
 </section>
 
-<!-- ============ 01 INTRODUCTION ============ -->
-<section class="chapter intro" id="introduction" data-chapter="01" data-name="Introduction">
-  <h2 class="ch-title"><span class="ch-num">01</span><span class="ch-name">Introduction</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
-
-  <p class="statement reveal-words">Moths come out when the heat drops and gather at the light. In a Cairo summer, so does everyone else. Moth Rogues makes the clothes for those evenings, and brings the people together.</p>
-
-  <div class="intro__grid">
-    <figure class="print intro__img parallax">
-      <img src="assets/img/cairo-alley.webp" alt="A narrow old Cairo street in afternoon light" width="934" height="1400" loading="lazy">
-      <figcaption>Cairo · placeholder photograph</figcaption>
-    </figure>
-    <div class="intro__text">
-      <h3 class="h3">The core concept</h3>
-      <p>Cairo lives after sunset. The heat breaks, the rooftops fill, the streets wake up. Moth Rogues is built around those hours: everyday clothes you could find on any good high-street rail, and a community that meets in them.</p>
-      <p>A <strong>Moth</strong> is anyone who comes out: to the weekly run, the monthly sunset, the night a new Issue drops. The clothes are how you recognise each other. The people are why you come back.</p>
-      <p>Zara sells you the clothes. We sell you the clothes and the evening.</p>
-
-      <h3 class="h3">The ambition</h3>
-      <p>Become the label young Egypt wears every day and the community it belongs to. Then start the same evenings in other cities.</p>
-    </div>
-  </div>
-
-  <div class="pillars">
-    <h3 class="h3 pillars__h">The creative direction in four words</h3>
-    <dl class="pillars__list">
-      <div><dt>Everyday</dt><dd>Clothes that sit on the main rail, not the niche one: tees, shirts, denim. Easy to wear, easy to buy.</dd></div>
-      <div><dt>After sunset</dt><dd>The brand lives in Cairo's evening hours: golden hour, night runs, rooftops.</dd></div>
-      <div><dt>Together</dt><dd>A community you can join for free by turning up. Members are numbered, photographed and named.</dd></div>
-      <div><dt>Issues</dt><dd>A plain core range that never changes, plus a few Issues a year, each launched with the community first.</dd></div>
-    </dl>
-  </div>
-</section>
-
-<!-- ============ 02 PHILOSOPHY ============ -->
-<section class="chapter philosophy field-light" id="philosophy" data-chapter="02" data-name="Philosophy">
-  <h2 class="ch-title"><span class="ch-num">02</span><span class="ch-name">Philosophy</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
-
-  <div class="philo__why">
-    <h3 class="display-q">Why we exist</h3>
-    <p class="big-p">Plenty of brands sell good basics. Almost none give you somewhere to wear them. We make the everyday clothes, and the evenings to wear them to.</p>
-  </div>
-
-  <div class="mv">
-    <div class="mv__item">
-      <h3 class="h3">Mission</h3>
-      <p class="mv__text">Make the everyday clothes people wear most, and give the people who wear them a reason to meet.</p>
-    </div>
-    <div class="mv__item">
-      <h3 class="h3">Vision</h3>
-      <p class="mv__text">A label you join, not just buy. Born in Cairo's evenings, then in every city that has them.</p>
-    </div>
-  </div>
-
-  <div class="values">
-    <h3 class="h3">Values</h3>
-    <ol class="values__list">
-      <li><span class="values__name">Everyday first.</span><span class="values__def">We design the clothes you wear most, at a price you can wear every day.</span></li>
-      <li><span class="values__name">Show up.</span><span class="values__def">The founders are at every run and every sunset. A community is built in person, not in a caption.</span></li>
-      <li><span class="values__name">Open door.</span><span class="values__def">Every ritual is free and open. No guest list, no dress code, no need to buy anything.</span></li>
-      <li><span class="values__name">Name everyone.</span><span class="values__def">Every member photographed is named and credited, every time.</span></li>
-      <li><span class="values__name">Keep it simple.</span><span class="values__def">Clean shapes, small marks, colours that all go together.</span></li>
-    </ol>
-  </div>
-
-  <div class="manifesto" id="manifesto">
-    <h3 class="h3">Manifesto</h3>
-    <p class="manifesto__text">The day is for getting through. The evening is for living. When the heat drops, we come out: to run, to talk, to watch the sun go down from a roof with people we did not know last month. We wear the same few things we love. We show up. Drawn to the light.</p>
-  </div>
-</section>
-
-<!-- ============ 03 POSITIONING ============ -->
-<section class="chapter positioning" id="positioning" data-chapter="03" data-name="Positioning">
-  <h2 class="ch-title"><span class="ch-num">03</span><span class="ch-name">Positioning</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
-
-  <div class="pos">
-    <div class="pos__text">
-      <h3 class="h3">Market positioning</h3>
-      <p>High-street labels sell clothes and nothing else. Hype labels sell belonging at hype prices, with clothes most people would not wear on a Tuesday. Moth Rogues takes the product of the first and the belonging of the second: everyday clothes, a real community, a fair price.</p>
-      <p class="note"><span class="tag tag--assume">Assumption</span> Positions are directional hypotheses from desk research, not measured market data.</p>
-    </div>
-    <div class="map" role="img" aria-label="Positioning map. Horizontal axis from clothes only to community. Vertical axis from hype to everyday. Zara and H&amp;M sit top left, everyday with no community. Moth Rogues sits top right, everyday with a community.">
-      <span class="map__axis map__axis--x1">Clothes only</span>
-      <span class="map__axis map__axis--x2">Community</span>
-      <span class="map__axis map__axis--y1">Hype</span>
-      <span class="map__axis map__axis--y2">Everyday</span>
-      <span class="map__dot" style="--x:34%;--y:46%">Elwood</span>
-      <span class="map__dot" style="--x:70%;--y:64%">Nude Project</span>
-      <span class="map__dot map__dot--quiet" style="--x:20%;--y:20%">Zara · H&amp;M</span>
-      <span class="map__dot map__dot--quiet" style="--x:36%;--y:80%">Local Instagram labels</span>
-      <span class="map__dot map__dot--us" style="--x:76%;--y:20%">Moth Rogues</span>
-    </div>
-  </div>
-
-  <div class="lessons">
-    <div class="lessons__col">
-      <h3 class="h3">From run clubs</h3>
-      <p>A fixed time and place every week is the strongest community tool there is. People come for the run and stay for the people.</p>
-    </div>
-    <div class="lessons__col">
-      <h3 class="h3">From Nude Project</h3>
-      <p>Founders who show up in person and tell the story in public. Drops named like chapters. An audience that grew because it was let in.</p>
-    </div>
-    <div class="lessons__col">
-      <h3 class="h3">From Zara and H&amp;M</h3>
-      <p>Clothes anyone can wear. Clear categories, clean product photography, and a range that goes together into an outfit without thinking.</p>
-    </div>
-    <div class="lessons__col lessons__col--ours">
-      <h3 class="h3">What stays ours</h3>
-      <p>The evenings. Golden hour, the night run, the rooftop. A community that meets in the clothes, from a city that comes alive after dark.</p>
-    </div>
-  </div>
-
-  <div class="audience">
-    <h3 class="h3">Target audience hypotheses</h3>
-    <p class="audience__lede">Three people we think we are for. Composites for now, to be tested in interviews. <span class="tag tag--assume">Assumption</span></p>
-    <div class="audience__row">
-      <article class="persona">
-        <figure class="print print--light"><img src="assets/img/saint-denim.webp" alt="Young woman in a denim jacket and hoodie smiling" width="933" height="1400" loading="lazy"></figure>
-        <h4>The New in Town, 24</h4>
-        <p class="persona__meta">Moved to Cairo for a job · looking for people</p>
-        <p>Knows her colleagues and nobody else. Came to one Night Run because a friend of a friend posted it. Now she brings people.</p>
-      </article>
-      <article class="persona">
-        <figure class="print print--light"><img src="assets/img/saint-red.webp" alt="Young man in a jacket and cap against a white wall" width="933" height="1400" loading="lazy"></figure>
-        <h4>The After-Work Runner, 27</h4>
-        <p class="persona__meta">Office job · runs when the heat breaks</p>
-        <p>Buys his basics on the high street and never thinks about it. Would happily pay a little more for the same tee if it came with the Thursday run.</p>
-      </article>
-      <article class="persona">
-        <figure class="print print--light"><img src="assets/img/saint-crouch.webp" alt="Young man in a black hoodie crouching in a studio" width="933" height="1400" loading="lazy"></figure>
-        <h4>The Rooftop Regular, 21</h4>
-        <p class="persona__meta">Student · never home before midnight in summer</p>
-        <p>Knows every good roof in the city. Wants to belong to something that is not a group chat, and to be in the photos.</p>
-      </article>
-    </div>
-  </div>
-
-  <div class="diff">
-    <h3 class="h3">Differentiation</h3>
-    <ol class="diff__list">
-      <li><b>Belonging</b><span>Buy the tee anywhere. Only here does it come with a Thursday run and a numbered membership.</span></li>
-      <li><b>Everyday</b><span>Main-rail clothes, not costume. Worn to work, to class and to the rooftop.</span></li>
-      <li><b>After sunset</b><span>A brand built on the hours Cairo actually lives.</span></li>
-      <li><b>Real people</b><span>Every face in our pictures is a member, named and credited.</span></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ 04 COMMUNITY ============ -->
-<section class="chapter community field-ink" id="community" data-chapter="04" data-name="Community">
-  <h2 class="ch-title"><span class="ch-num">04</span><span class="ch-name">Community</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
-
-  <div class="comm__intro">
-    <p class="statement">Moths gather at the light. So do we. Anyone who turns up is a Moth.</p>
-    <figure class="print print--dark comm__img parallax"><img src="assets/img/comm-rooftop.webp" alt="Friends hanging out on a city rooftop" width="1400" height="936" loading="lazy"></figure>
-  </div>
-
-  <div class="flow">
-    <h3 class="h3">How someone becomes a Moth</h3>
-    <ol class="flow__list">
-      <li><b>Turn up</b><span>A friend brings you to a run or a sunset. It is free, and nobody asks what you are wearing.</span></li>
-      <li><b>Get a number</b><span>Your first time, you are given a Moth number: Moth 001, Moth 027, Moth 112.</span></li>
-      <li><b>Earn the tee</b><span>Come three times and you get the members' tee, printed with your number. It is never sold.</span></li>
-      <li><b>Get in first</b><span>Members hear about every Issue first and buy it a day before anyone else.</span></li>
-    </ol>
-  </div>
-
-  <div class="comm__cols">
-    <div>
-      <h3 class="h3">Golden Hour</h3>
-      <p>Once a month, at sunset, on a different roof or open space. Music, something cold to drink, a photographer. The moth goes to the light; so do we.</p>
-    </div>
-    <div>
-      <h3 class="h3">Night Run</h3>
-      <p>Every Thursday at 9 pm, when the city is finally cool enough. Five easy kilometres, every pace welcome, a drink after. The weekly heartbeat of the community.</p>
-    </div>
-    <div>
-      <h3 class="h3">Drop Night</h3>
-      <p>Each Issue launches at an evening event for members before it goes online. They try it on first, and they are the first people photographed in it.</p>
-    </div>
-  </div>
-
-  <div class="comm__cols">
-    <div>
-      <h3 class="h3">Who it brings together</h3>
-      <p>People new to the city, the after-work crowd, students, runners, anyone who would rather be outside after sunset. Mixed on purpose.</p>
-    </div>
-    <div>
-      <h3 class="h3">How we stay in touch</h3>
-      <p>A WhatsApp channel and Instagram Close Friends for members: dates, places, first access. Both are free and both are where people already are.</p>
-    </div>
-    <div>
-      <h3 class="h3">Start small</h3>
-      <p>The first Golden Hour is twenty friends of friends. Grow it by invitation before it is ever advertised. A full small room beats an empty big one.</p>
-    </div>
-  </div>
-  <p class="note"><span class="tag tag--approve">Needs approval</span> The names Golden Hour, Night Run and Drop Night, the three-visit rule for the members' tee, and Thursday as run night.</p>
-</section>
-
-<!-- ============ 05 VISUAL IDENTITY ============ -->
-<section class="chapter identity" id="identity" data-chapter="05" data-name="Visual Identity">
-  <h2 class="ch-title"><span class="ch-num">05</span><span class="ch-name">Visual Identity</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+<!-- ============ 01 VISUAL IDENTITY ============ -->
+<section class="chapter identity" id="identity" data-chapter="01" data-name="Visual Identity">
+  <h2 class="ch-title"><span class="ch-num">01</span><span class="ch-name">Visual Identity</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
 
   <!-- Logo -->
   <div class="logos">
     <div class="logos__head">
       <h3 class="display-q">Logo</h3>
-      <p>Two marks, nothing more: the handwritten signature and the moth. The signature is the name; the moth is the symbol, and either can stand alone. The signature is set in Herr Von Muellerhoff for now; the final mark should be lettered by hand from it. <span class="tag tag--approve">Needs approval</span></p>
+      <p>Three marks: the handwritten signature, the moth and the hotel seal. The signature is the name, the moth is the symbol and the seal is the stamp of our imaginary hotel. Each can stand alone. The signature is set in Herr Von Muellerhoff for now; the final mark should be lettered by hand from it. <span class="tag tag--approve">Needs approval</span></p>
     </div>
     <div class="logos__grid">
       <figure class="logo-tile logo-tile--paper">
@@ -330,9 +124,21 @@
       </figure>
             <figure class="logo-tile logo-tile--ink">
         <svg class="lt-seal" viewBox="0 0 200 200" aria-hidden="true"><g fill="currentColor"><path d="M107 84 C132 70 170 66 190 72 C190 86 168 108 136 116 C122 119 111 114 107 106 Z"/><path d="M107 84 C132 70 170 66 190 72 C190 86 168 108 136 116 C122 119 111 114 107 106 Z" transform="translate(200 0) scale(-1 1)"/><path d="M107 110 C122 115 138 124 140 138 C132 150 116 146 107 132 Z"/><path d="M107 110 C122 115 138 124 140 138 C132 150 116 146 107 132 Z" transform="translate(200 0) scale(-1 1)"/><path d="M102 76 C106 64 114 55 126 50 C123 58 114 68 104 78 Z"/><path d="M102 76 C106 64 114 55 126 50 C123 58 114 68 104 78 Z" transform="translate(200 0) scale(-1 1)"/><ellipse cx="100" cy="90" rx="7.5" ry="13"/><path d="M93.5 104 C93 122 97 140 100 150 C103 140 107 122 106.5 104 Z"/></g></svg>
-        <figcaption>The moth. Drawn from a real moth: swept-back wings and feathered antennae, the two halves always mirrored. The community's mark: on the members' tee, the graphic tee, stickers and the profile picture. Never on the core range.</figcaption>
+        <figcaption>The moth. Drawn from a real moth: swept-back wings and feathered antennae, the two halves always mirrored. The brand's symbol: on the graphic tee, the members' tee, stickers and the profile picture. Never on the core range.</figcaption>
+      </figure>
+      <figure class="logo-tile logo-tile--sky">
+        <svg class="lt-hotel" viewBox="0 0 320 220" aria-hidden="true"><ellipse cx="160" cy="110" rx="156" ry="106" fill="currentColor"/><ellipse cx="160" cy="110" rx="146" ry="96" fill="none" stroke="var(--cream)" stroke-opacity=".55" stroke-width="1.2"/><text x="160" y="62" text-anchor="middle" class="lt-hotel__k">GRAND HOTEL</text><use href="#moth" x="118" y="66" width="84" height="84" color="var(--amber)"/><text x="160" y="168" text-anchor="middle" class="lt-hotel__l">OPEN FROM SUNSET · SINCE 2027</text></svg>
+        <figcaption>The hotel seal. The stamp of the Grand Hotel, our imaginary hotel. For the graphic tee, hang tags, bags and stickers. Always navy, with the moth in amber.</figcaption>
       </figure>
           </div>
+  </div>
+
+  <div class="hotel">
+    <p class="statement">Moth Rogues is a hotel that doesn't exist.</p>
+    <div class="hotel__text">
+      <p>It opens at sunset, every summer since 2027. Every graphic we make comes from it: luggage stickers, room keys, stationery, a pool towel. The Grand Hotel Tee is the first. It gives every future graphic one place to come from, so no new design starts from nothing.</p>
+      <p class="note"><span class="tag tag--approve">Needs approval</span> The hotel as the source of all graphics, and the seal as a third mark.</p>
+    </div>
   </div>
 
   <!-- Clear space + misuse -->
@@ -359,17 +165,17 @@
   <div class="colour">
     <div class="colour__head">
       <h3 class="display-q">Colour</h3>
-      <p>A strictly monochrome palette: five greys from paper to carbon. Colour belongs to the garments, never to the brand (see Garment colours in Product). Click a swatch to copy its value.</p>
+      <p>Five colours taken from one summer evening: the sky, the navy of night, the stone of a hotel terrace, cream stationery and an amber sunset. Navy carries the type, sky and stone carry the pages, amber is kept for the moth and small accents. Click a swatch to copy its value.</p>
     </div>
     <div class="swatches">
-      <button class="swatch" style="--c:#F2F2F0;--t:#141414" data-hex="#F2F2F0"><span class="swatch__name">Paper</span><span class="swatch__src">Highlights, labels, cards</span><span class="swatch__hex">#F2F2F0</span></button>
-      <button class="swatch" style="--c:#E4E4E1;--t:#141414" data-hex="#E4E4E1"><span class="swatch__name">Concrete</span><span class="swatch__src">Primary ground</span><span class="swatch__hex">#E4E4E1</span></button>
-      <button class="swatch" style="--c:#A3A3A0;--t:#141414" data-hex="#A3A3A0"><span class="swatch__name">Ash</span><span class="swatch__src">Secondary fields, rules</span><span class="swatch__hex">#A3A3A0</span></button>
-      <button class="swatch" style="--c:#3B3B39;--t:#E4E4E1" data-hex="#3B3B39"><span class="swatch__name">Graphite</span><span class="swatch__src">Supporting dark</span><span class="swatch__hex">#3B3B39</span></button>
-      <button class="swatch" style="--c:#141414;--t:#E4E4E1" data-hex="#141414"><span class="swatch__name">Carbon</span><span class="swatch__src">Type and ink</span><span class="swatch__hex">#141414</span></button>
+      <button class="swatch" style="--c:#1C2846;--t:#EEECE6" data-hex="#1C2846"><span class="swatch__name">Navy</span><span class="swatch__src">Type, ink, the seal</span><span class="swatch__hex">#1C2846</span></button>
+      <button class="swatch" style="--c:#B9CADA;--t:#1C2846" data-hex="#B9CADA"><span class="swatch__name">Sky</span><span class="swatch__src">Covers, open fields</span><span class="swatch__hex">#B9CADA</span></button>
+      <button class="swatch" style="--c:#DEDBD2;--t:#1C2846" data-hex="#DEDBD2"><span class="swatch__name">Stone</span><span class="swatch__src">Primary page ground</span><span class="swatch__hex">#DEDBD2</span></button>
+      <button class="swatch" style="--c:#EEECE6;--t:#1C2846" data-hex="#EEECE6"><span class="swatch__name">Cream</span><span class="swatch__src">Cards, labels, stationery</span><span class="swatch__hex">#EEECE6</span></button>
+      <button class="swatch" style="--c:#C9822F;--t:#1C2846" data-hex="#C9822F"><span class="swatch__name">Amber</span><span class="swatch__src">The moth, small accents</span><span class="swatch__hex">#C9822F</span></button>
     </div>
-    <p class="colour__ratio">Proportion guide: 50% Concrete · 25% Carbon · 10% Paper · 10% Ash · 5% Graphite</p>
-    <div class="ratio-bar" aria-hidden="true"><i style="--w:50%;--c:#E4E4E1"></i><i style="--w:25%;--c:#141414"></i><i style="--w:10%;--c:#F2F2F0"></i><i style="--w:10%;--c:#A3A3A0"></i><i style="--w:5%;--c:#3B3B39"></i></div>
+    <p class="colour__ratio">Proportion guide: 40% Stone · 25% Sky · 20% Navy · 10% Cream · 5% Amber</p>
+    <div class="ratio-bar" aria-hidden="true"><i style="--w:40%;--c:#DEDBD2"></i><i style="--w:25%;--c:#B9CADA"></i><i style="--w:20%;--c:#1C2846"></i><i style="--w:10%;--c:#EEECE6"></i><i style="--w:5%;--c:#C9822F"></i></div>
   </div>
 
   <!-- Type -->
@@ -377,23 +183,23 @@
     <h3 class="display-q">Typography</h3>
     <div class="type__grid">
       <div class="type__spec type__spec--display">
-        <p class="type__sample" contenteditable="true" spellcheck="false" aria-label="Editable display type sample">Ordinary is enough.</p>
-        <p class="type__meta"><b>Archivo</b> · Display. A sturdy grotesque with roots in late-19th-century American type: heavy, upright, unfussy. Black weight for the wordmark and headlines, narrowed slightly for impact.</p>
+        <p class="type__sample" contenteditable="true" spellcheck="false" aria-label="Editable display type sample">Open from sunset.</p>
+        <p class="type__meta"><b>Bodoni Moda</b> · Display. A high-contrast Didone, the face of old hotel letterheads and summer labels. Italic for headlines, roman for small titles.</p>
       </div>
       <div class="type__spec">
         <p class="type__sample type__sample--body">Heavyweight cotton, cut true to size, sun-faded until it looks like it has lived a few summers.</p>
-        <p class="type__meta"><b>Schibsted Grotesk</b> · Text. A clean grotesque, clear at every size.</p>
+        <p class="type__meta"><b>Archivo</b> · Text. A plain, sturdy grotesque for everything else, so the headlines can be the dressy part.</p>
       </div>
       <div class="type__spec type__spec--wide">
         <p class="type__sample type__sample--mono">ISSUE 01 / THE MOTH TEE / 280 GSM / CAIRO</p>
-        <p class="type__meta"><b>Courier Prime</b> · Labels, specifications, captions. The typewriter in the back office.</p>
+        <p class="type__meta"><b>Archivo, tracked capitals</b> · Labels, specifications, captions. The small print on a hotel key tag.</p>
       </div>
     </div>
     <div class="scale" aria-label="Type scale">
-      <p class="scale__row"><span>Display</span><b class="s1">Aa</b><i>Archivo Black 900 · 96 / 86</i></p>
-      <p class="scale__row"><span>Headline</span><b class="s2">Aa</b><i>Archivo ExtraBold 800 · 48 / 46</i></p>
-      <p class="scale__row"><span>Body</span><b class="s3">Aa</b><i>Schibsted 400 · 17 / 26</i></p>
-      <p class="scale__row"><span>Label</span><b class="s4">Aa</b><i>Courier Prime 700 · 13 / 18 · caps</i></p>
+      <p class="scale__row"><span>Display</span><b class="s1">Aa</b><i>Bodoni Moda Italic 500 · 96 / 96</i></p>
+      <p class="scale__row"><span>Headline</span><b class="s2">Aa</b><i>Bodoni Moda Italic 500 · 48 / 50</i></p>
+      <p class="scale__row"><span>Body</span><b class="s3">Aa</b><i>Archivo 400 · 17 / 26</i></p>
+      <p class="scale__row"><span>Label</span><b class="s4">Aa</b><i>Archivo 600 · 12 / 18 · caps, tracked</i></p>
     </div>
   </div>
 
@@ -412,7 +218,7 @@
   <div class="photo">
     <div class="photo__head">
       <h3 class="display-q">Photography</h3>
-      <p>Shot in colour, published in black and white with a fine grain. Real people in real places, framed like a studio portrait.</p>
+      <p>Shot and published in colour: warm, slightly faded, like a good holiday photograph. Real people in real places, framed like a portrait.</p>
     </div>
     <div class="photo__grid">
       <figure class="print pg pg--a"><img src="assets/img/saint-hood.webp" alt="Young man leaning on a wall in a hoodie" width="933" height="1400" loading="lazy"><figcaption>Portrait · eye level, close</figcaption></figure>
@@ -422,7 +228,7 @@
     <ul class="rules">
       <li><b>Members, not models.</b> Real people from the runs and sunsets, in real places.</li>
       <li><b>Low sun or flash.</b> Golden hour, or direct flash after dark. Never flat studio light.</li>
-      <li><b>Black and white.</b> Every published image is monochrome.</li>
+      <li><b>Warm colour.</b> Soft, sun-faded colour. Never black and white, never oversaturated.</li>
       <li><b>Credit on the frame.</b> Every image names its subject and photographer.</li>
     </ul>
   </div>
@@ -437,14 +243,14 @@
       <figure class="print rf rf--c"><img src="assets/img/cairo-shutters.webp" alt="A street with closed metal shop shutters" width="1400" height="966" loading="lazy"><figcaption>Friday shutters</figcaption></figure>
       <figure class="print rf rf--d"><img src="assets/img/saint-curls.webp" alt="Young woman with curly hair in front of old buildings" width="928" height="1400" loading="lazy"><figcaption>Street portraiture</figcaption></figure>
       <figure class="print rf rf--e"><img src="assets/img/comm-bridge.webp" alt="Friends sitting together under a bridge at night" width="1400" height="856" loading="lazy"><figcaption>Night gatherings</figcaption></figure>
-      <div class="rf rf--words"><p>Cairo after sunset · rooftops at golden hour · a run club under streetlights · friends on a night out · old hotel luggage stickers · moths around a streetlamp · portraits of real members</p></div>
+      <div class="rf rf--words"><p>Cairo after sunset · rooftops at golden hour · old hotel luggage stickers · riviera postcards · a run club under streetlights · friends on a night out · moths around a streetlamp · portraits of real members</p></div>
     </div>
   </div>
 </section>
 
-<!-- ============ 06 PRODUCT ============ -->
-<section class="chapter product" id="product" data-chapter="06" data-name="Product">
-  <h2 class="ch-title"><span class="ch-num">06</span><span class="ch-name">Product</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+<!-- ============ 02 PRODUCT ============ -->
+<section class="chapter product" id="product" data-chapter="02" data-name="Product">
+  <h2 class="ch-title"><span class="ch-num">02</span><span class="ch-name">Product</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
 
   <div class="prod__intro">
     <p class="statement">Clothes for the main rail. Plain tees, a waffle henley, stripes, a shirt, one graphic tee and wide denim, in soft summer colours that all go together. The brand is in the people, not printed across the chest.</p>
@@ -473,7 +279,7 @@
   </div>
 
   <div class="gcol">
-    <div class="gcol__head"><h3 class="h3">Garment colours</h3><p>The brand stays grey. The clothes carry the colour, and every colour is sun-faded and soft, never bright.</p></div>
+    <div class="gcol__head"><h3 class="h3">Garment colours</h3><p>The clothes share the brand's sky, navy, stone and amber and add a few of their own. Every colour is sun-faded and soft, never bright.</p></div>
     <ul class="gcol__list">
       <li><span class="gcol__chip" style="--c:#3C3B37"></span><b>Carbon</b><span>Moth Tee · #3C3B37</span></li>
       <li><span class="gcol__chip" style="--c:#E8DCC2"></span><b>Cream</b><span>Moth Tee · #E8DCC2</span></li>
@@ -550,9 +356,157 @@
   </div>
 </section>
 
-<!-- ============ 07 COMMUNICATION ============ -->
-<section class="chapter communication field-graphite" id="communication" data-chapter="07" data-name="Communication">
-  <h2 class="ch-title"><span class="ch-num">07</span><span class="ch-name">Communication</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+<!-- ============ 03 THE IDEA ============ -->
+<section class="chapter intro field-light" id="introduction" data-chapter="03" data-name="The Idea">
+  <h2 class="ch-title"><span class="ch-num">03</span><span class="ch-name">The Idea</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+
+  <p class="statement reveal-words">Moths come out when the heat drops and gather at the light. In a Cairo summer, so does everyone else. Moth Rogues makes the clothes for those evenings, and brings the people together.</p>
+
+  <div class="intro__grid">
+    <figure class="print intro__img parallax">
+      <img src="assets/img/cairo-alley.webp" alt="A narrow old Cairo street in afternoon light" width="934" height="1400" loading="lazy">
+      <figcaption>Cairo · placeholder photograph</figcaption>
+    </figure>
+    <div class="intro__text">
+      <h3 class="h3">The core concept</h3>
+      <p>Cairo lives after sunset. The heat breaks, the rooftops fill, the streets wake up. Moth Rogues is built around those hours: everyday clothes you could find on any good high-street rail, and a community that meets in them.</p>
+      <p>A <strong>Moth</strong> is anyone who comes out: to the weekly run, the monthly sunset, the night a new Issue drops. The clothes are how you recognise each other. The people are why you come back.</p>
+      <p>Zara sells you the clothes. We sell you the clothes and the evening.</p>
+
+      <h3 class="h3">The ambition</h3>
+      <p>Become the label young Egypt wears every day and the community it belongs to. Then start the same evenings in other cities.</p>
+    </div>
+  </div>
+
+  <div class="pillars">
+    <h3 class="h3 pillars__h">The creative direction in four words</h3>
+    <dl class="pillars__list">
+      <div><dt>Everyday</dt><dd>Clothes that sit on the main rail, not the niche one: tees, shirts, denim. Easy to wear, easy to buy.</dd></div>
+      <div><dt>After sunset</dt><dd>The brand lives in Cairo's evening hours: golden hour, night runs, rooftops.</dd></div>
+      <div><dt>One hotel</dt><dd>Every graphic comes from one imaginary place: a grand hotel that opens at sunset.</dd></div>
+      <div><dt>Issues</dt><dd>A plain core range that never changes, plus a few Issues a year, each launched with the community first.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ 04 PHILOSOPHY ============ -->
+<section class="chapter philosophy" id="philosophy" data-chapter="04" data-name="Philosophy">
+  <h2 class="ch-title"><span class="ch-num">04</span><span class="ch-name">Philosophy</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+
+  <div class="philo__why">
+    <h3 class="display-q">Why we exist</h3>
+    <p class="big-p">Plenty of brands sell good basics. Almost none give you somewhere to wear them. We make the everyday clothes, and the evenings to wear them to.</p>
+  </div>
+
+  <div class="mv">
+    <div class="mv__item">
+      <h3 class="h3">Mission</h3>
+      <p class="mv__text">Make the everyday clothes people wear most, and give the people who wear them a reason to meet.</p>
+    </div>
+    <div class="mv__item">
+      <h3 class="h3">Vision</h3>
+      <p class="mv__text">A label you join, not just buy. Born in Cairo's evenings, then in every city that has them.</p>
+    </div>
+  </div>
+
+  <div class="values">
+    <h3 class="h3">Values</h3>
+    <ol class="values__list">
+      <li><span class="values__name">Everyday first.</span><span class="values__def">We design the clothes you wear most, at a price you can wear every day.</span></li>
+      <li><span class="values__name">Show up.</span><span class="values__def">The founders are at every run and every sunset. A community is built in person, not in a caption.</span></li>
+      <li><span class="values__name">Open door.</span><span class="values__def">Every ritual is free and open. No guest list, no dress code, no need to buy anything.</span></li>
+      <li><span class="values__name">Name everyone.</span><span class="values__def">Every member photographed is named and credited, every time.</span></li>
+      <li><span class="values__name">Keep it simple.</span><span class="values__def">Clean shapes, small marks, colours that all go together.</span></li>
+    </ol>
+  </div>
+
+  <div class="manifesto" id="manifesto">
+    <h3 class="h3">Manifesto</h3>
+    <p class="manifesto__text">The day is for getting through. The evening is for living. When the heat drops, we come out: to run, to talk, to watch the sun go down from a roof with people we did not know last month. We wear the same few things we love. We show up. Drawn to the light.</p>
+  </div>
+</section>
+
+<!-- ============ 05 POSITIONING ============ -->
+<section class="chapter positioning field-light" id="positioning" data-chapter="05" data-name="Positioning">
+  <h2 class="ch-title"><span class="ch-num">05</span><span class="ch-name">Positioning</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+
+  <div class="pos">
+    <div class="pos__text">
+      <h3 class="h3">Market positioning</h3>
+      <p>High-street labels sell clothes and nothing else. Hype labels sell belonging at hype prices, with clothes most people would not wear on a Tuesday. Moth Rogues takes the product of the first and the belonging of the second: everyday clothes, a real community, a fair price.</p>
+      <p class="note"><span class="tag tag--assume">Assumption</span> Positions are directional hypotheses from desk research, not measured market data.</p>
+    </div>
+    <div class="map" role="img" aria-label="Positioning map. Horizontal axis from clothes only to community. Vertical axis from hype to everyday. Zara and H&amp;M sit top left, everyday with no community. Moth Rogues sits top right, everyday with a community.">
+      <span class="map__axis map__axis--x1">Clothes only</span>
+      <span class="map__axis map__axis--x2">Community</span>
+      <span class="map__axis map__axis--y1">Hype</span>
+      <span class="map__axis map__axis--y2">Everyday</span>
+      <span class="map__dot" style="--x:34%;--y:46%">Elwood</span>
+      <span class="map__dot" style="--x:70%;--y:64%">Nude Project</span>
+      <span class="map__dot map__dot--quiet" style="--x:20%;--y:20%">Zara · H&amp;M</span>
+      <span class="map__dot map__dot--quiet" style="--x:36%;--y:80%">Local Instagram labels</span>
+      <span class="map__dot map__dot--us" style="--x:76%;--y:20%">Moth Rogues</span>
+    </div>
+  </div>
+
+  <div class="lessons">
+    <div class="lessons__col">
+      <h3 class="h3">From run clubs</h3>
+      <p>A fixed time and place every week is the strongest community tool there is. People come for the run and stay for the people.</p>
+    </div>
+    <div class="lessons__col">
+      <h3 class="h3">From Nude Project</h3>
+      <p>Founders who show up in person and tell the story in public. Drops named like chapters. An audience that grew because it was let in.</p>
+    </div>
+    <div class="lessons__col">
+      <h3 class="h3">From Zara and H&amp;M</h3>
+      <p>Clothes anyone can wear. Clear categories, clean product photography, and a range that goes together into an outfit without thinking.</p>
+    </div>
+    <div class="lessons__col lessons__col--ours">
+      <h3 class="h3">What stays ours</h3>
+      <p>The evenings. Golden hour, the night run, the rooftop. A community that meets in the clothes, from a city that comes alive after dark.</p>
+    </div>
+  </div>
+
+  <div class="audience">
+    <h3 class="h3">Target audience hypotheses</h3>
+    <p class="audience__lede">Three people we think we are for. Composites for now, to be tested in interviews. <span class="tag tag--assume">Assumption</span></p>
+    <div class="audience__row">
+      <article class="persona">
+        <figure class="print print--light"><img src="assets/img/saint-denim.webp" alt="Young woman in a denim jacket and hoodie smiling" width="933" height="1400" loading="lazy"></figure>
+        <h4>The New in Town, 24</h4>
+        <p class="persona__meta">Moved to Cairo for a job · looking for people</p>
+        <p>Knows her colleagues and nobody else. Came to one Night Run because a friend of a friend posted it. Now she brings people.</p>
+      </article>
+      <article class="persona">
+        <figure class="print print--light"><img src="assets/img/saint-red.webp" alt="Young man in a jacket and cap against a white wall" width="933" height="1400" loading="lazy"></figure>
+        <h4>The After-Work Runner, 27</h4>
+        <p class="persona__meta">Office job · runs when the heat breaks</p>
+        <p>Buys his basics on the high street and never thinks about it. Would happily pay a little more for the same tee if it came with the Thursday run.</p>
+      </article>
+      <article class="persona">
+        <figure class="print print--light"><img src="assets/img/saint-crouch.webp" alt="Young man in a black hoodie crouching in a studio" width="933" height="1400" loading="lazy"></figure>
+        <h4>The Rooftop Regular, 21</h4>
+        <p class="persona__meta">Student · never home before midnight in summer</p>
+        <p>Knows every good roof in the city. Wants to belong to something that is not a group chat, and to be in the photos.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="diff">
+    <h3 class="h3">Differentiation</h3>
+    <ol class="diff__list">
+      <li><b>Belonging</b><span>Buy the tee anywhere. Only here does it come with a Thursday run and a numbered membership.</span></li>
+      <li><b>Everyday</b><span>Main-rail clothes, not costume. Worn to work, to class and to the rooftop.</span></li>
+      <li><b>After sunset</b><span>A brand built on the hours Cairo actually lives.</span></li>
+      <li><b>Real people</b><span>Every face in our pictures is a member, named and credited.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 06 COMMUNICATION ============ -->
+<section class="chapter communication field-graphite" id="communication" data-chapter="06" data-name="Communication">
+  <h2 class="ch-title"><span class="ch-num">06</span><span class="ch-name">Communication</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
 
   <div class="voice">
     <div class="voice__intro">
@@ -583,7 +537,7 @@
   <div class="social">
     <div class="social__head">
       <h3 class="display-q">Social media</h3>
-      <p>An Instagram grid with a steady rhythm: portraits, product, city and type, in a monochrome palette with the clothes as the colour. <span class="tag tag--explore">Exploration</span></p>
+      <p>An Instagram grid with a steady rhythm: portraits, product, city and type, in the brand's sky, stone and navy, with the clothes adding the rest. <span class="tag tag--explore">Exploration</span></p>
     </div>
     <div class="ig">
       <div class="ig__bar"><span class="ig__handle">@mothrogues</span><span class="ig__stats">Issue 01 · Cairo</span></div>
@@ -628,6 +582,42 @@
   </div>
 </section>
 
+<!-- ============ 07 COMMUNITY ============ -->
+<section class="chapter community field-ink" id="community" data-chapter="07" data-name="Community">
+  <h2 class="ch-title"><span class="ch-num">07</span><span class="ch-name">Community</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
+
+  <div class="comm__intro">
+    <p class="statement">Moths gather at the light. So do we. Anyone who turns up is a Moth.</p>
+    <figure class="print print--dark comm__img parallax"><img src="assets/img/comm-rooftop.webp" alt="Friends hanging out on a city rooftop" width="1400" height="936" loading="lazy"></figure>
+  </div>
+
+  <div class="flow">
+    <h3 class="h3">How someone becomes a Moth</h3>
+    <ol class="flow__list">
+      <li><b>Turn up</b><span>A friend brings you to a run or a sunset. It is free, and nobody asks what you are wearing.</span></li>
+      <li><b>Get a number</b><span>Your first time, you are given a Moth number: Moth 001, Moth 027, Moth 112.</span></li>
+      <li><b>Earn the tee</b><span>Come three times and you get the members' tee, printed with your number. It is never sold.</span></li>
+      <li><b>Get in first</b><span>Members hear about every Issue first and buy it a day before anyone else.</span></li>
+    </ol>
+  </div>
+
+  <div class="comm__cols">
+    <div>
+      <h3 class="h3">Golden Hour</h3>
+      <p>Once a month, at sunset, on a different roof or open space. Music, something cold to drink, a photographer. The moth goes to the light; so do we.</p>
+    </div>
+    <div>
+      <h3 class="h3">Night Run</h3>
+      <p>Every Thursday at 9 pm, when the city is finally cool enough. Five easy kilometres, every pace welcome, a drink after. The weekly heartbeat of the community.</p>
+    </div>
+    <div>
+      <h3 class="h3">Drop Night</h3>
+      <p>Each Issue launches at an evening event for members before it goes online. They try it on first, and they are the first people photographed in it.</p>
+    </div>
+  </div>
+  <p class="note"><span class="tag tag--approve">Needs approval</span> The names Golden Hour, Night Run and Drop Night, the three-visit rule for the members' tee, and Thursday as run night.</p>
+</section>
+
 <!-- ============ 08 EXPERIENCE ============ -->
 <section class="chapter experience" id="experience" data-chapter="08" data-name="Experience">
   <h2 class="ch-title"><span class="ch-num">08</span><span class="ch-name">Experience</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
@@ -640,8 +630,8 @@
     <div class="pack__scene">
       <div class="mailer"><svg class="mailer__moth" viewBox="0 0 200 200" aria-hidden="true"><use href="#moth"/></svg><span class="mailer__sig">moth rogues</span></div>
       <div class="pack__card"><span>Issue 01</span><b>Thank you<br>for wearing<br>it well.</b><svg class="pack__sig" viewBox="0 0 320 110" aria-hidden="true"><use href="#sig"/></svg></div>
-      <div class="pack__sticker"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#141414"/><use href="#moth" x="22" y="18" width="76" height="76" color="#E4E4E1"/><text x="60" y="98" text-anchor="middle" font-family="Courier Prime" font-weight="700" font-size="10" fill="#E4E4E1">ISSUE 01</text></svg></div>
-      <div class="pack__tag"><svg viewBox="0 0 120 220" aria-hidden="true"><path d="M10 30 L60 4 L110 30 L110 210 L10 210 Z" fill="#F2F2F0" stroke="#141414" stroke-width="2"/><circle cx="60" cy="30" r="7" fill="none" stroke="#141414" stroke-width="2"/><text x="60" y="130" text-anchor="middle" font-family="Courier Prime" font-size="11" fill="#141414">THE MOTH TEE</text><text x="60" y="148" text-anchor="middle" font-family="Courier Prime" font-size="11" fill="#141414">280 GSM · CAIRO</text><text x="60" y="186" text-anchor="middle" font-family="Herr Von Muellerhoff, cursive" font-size="22" fill="#141414">moth rogues</text></svg></div>
+      <div class="pack__sticker"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#1C2846"/><use href="#moth" x="22" y="18" width="76" height="76" color="#C9822F"/><text x="60" y="98" text-anchor="middle" font-family="Courier Prime" font-weight="700" font-size="10" fill="#E4E4E1">ISSUE 01</text></svg></div>
+      <div class="pack__tag"><svg viewBox="0 0 120 220" aria-hidden="true"><path d="M10 30 L60 4 L110 30 L110 210 L10 210 Z" fill="#EEECE6" stroke="#1C2846" stroke-width="2"/><circle cx="60" cy="30" r="7" fill="none" stroke="#141414" stroke-width="2"/><text x="60" y="130" text-anchor="middle" font-family="Courier Prime" font-size="11" fill="#1C2846">THE MOTH TEE</text><text x="60" y="148" text-anchor="middle" font-family="Courier Prime" font-size="11" fill="#1C2846">280 GSM · CAIRO</text><text x="60" y="186" text-anchor="middle" font-family="Herr Von Muellerhoff, cursive" font-size="22" fill="#1C2846">moth rogues</text></svg></div>
     </div>
     <ul class="pack__list">
       <li><b>Mailer box</b> A carbon box with the moth on the lid.</li>
@@ -682,7 +672,7 @@
 <section class="chapter future field-ink" id="future" data-chapter="09" data-name="Future">
   <h2 class="ch-title"><span class="ch-num">09</span><span class="ch-name">Future</span><span class="ch-run">Moth Rogues · Brand Book</span></h2>
 
-  <p class="statement">Long term: a community that starts on Cairo's rooftops and opens a new chapter in every city that comes alive after dark.</p>
+  <p class="statement">Long term: an everyday label that starts in Cairo and opens a new chapter in every city that comes alive after dark.</p>
 
   <div class="metro">
     <h3 class="h3">The route</h3>
@@ -733,11 +723,11 @@
       <h3 class="h3"><span class="tag tag--approve">Needs your approval</span></h3>
       <ol class="ledger__list">
         <li><b>The name "Moth Rogues"</b> Your proposal. Run trademark, @mothrogues handle and domain searches before committing, and check that "rogue" lands as playful rather than criminal with your audience.</li>
-        <li><b>The signature and the moth as the only two marks</b> The moth is the community's mark and stays off the core range. The signature is set in Herr Von Muellerhoff as a stand-in; commission a hand-lettered version before production.</li>
-        <li><b>The monochrome palette</b> Five greys, with colour reserved for garments.</li>
+        <li><b>Three marks: the signature, the moth and the hotel seal</b> The moth stays off the core range. The signature is set in Herr Von Muellerhoff as a stand-in; commission a hand-lettered version before production.</li>
+        <li><b>The evening palette</b> Navy, sky, stone, cream and amber, with Bodoni Moda and Archivo as the type.</li>
         <li><b>"Drawn to the light."</b> as the lead tagline.</li>
         <li><b>Issue 01 "Downtown"</b> as the first drop: six pieces in twelve colourways, with the Grand Hotel Tee as the one graphic.</li>
-        <li><b>Garment colours</b> Carbon, cream, black, stone, slate, navy, sunset, pale sky, sky, sand, indigo and off-white bring colour into Issue 01, while the brand itself stays grey.</li>
+        <li><b>Garment colours</b> Carbon, cream, black, stone, slate, navy, sunset, pale sky, sky, sand, indigo and off-white bring colour into Issue 01, alongside the brand palette.</li>
         <li><b>Community at the centre</b> The Moths, Golden Hour, the Night Run, Drop Night, numbered membership and a members' tee that is never sold.</li>
         <li><b>Egyptian cotton and local production</b> as a public promise.</li>
       </ol>
@@ -781,6 +771,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/DrawSVGPlugin.min.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=20261211h"></script>
 </body>
 </html>

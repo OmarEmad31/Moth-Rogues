@@ -31,13 +31,14 @@
   const navNum = $(".nav__num");
   const navName = $(".nav__name");
   const themes = {
-    "field-light": ["#E4E4E1", "#141414", "#141414"],
-    "field-ink": ["#141414", "#E4E4E1", "#E4E4E1"],
-    "field-graphite": ["#3B3B39", "#E4E4E1", "#E4E4E1"],
-    paper: ["#E4E4E1", "#141414", "#141414"],
+    "field-light": ["#B9CADA", "#1C2846", "#C9822F"],
+    "field-sky": ["#B9CADA", "#1C2846", "#C9822F"],
+    "field-ink": ["#1C2846", "#EEECE6", "#C9822F"],
+    "field-graphite": ["#2E3B5E", "#EEECE6", "#C9822F"],
+    paper: ["#DEDBD2", "#1C2846", "#C9822F"],
   };
   const setTheme = (sec) => {
-    const key = ["field-light", "field-ink", "field-graphite"].find((c) => sec.classList.contains(c)) || "paper";
+    const key = ["field-light", "field-sky", "field-ink", "field-graphite"].find((c) => sec.classList.contains(c)) || "paper";
     const [bg, fg, halo] = themes[key];
     nav.style.setProperty("--nav-bg", bg);
     nav.style.setProperty("--nav-fg", fg);
