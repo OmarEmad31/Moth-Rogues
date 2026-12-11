@@ -19,7 +19,7 @@
 
 const IMG = "../assets/img/mock/";
 
-export const COLLECTION = { issue: "Issue 01", title: "Check-In", total: 6 };
+export const COLLECTION = { issue: "Issue 01", title: "Check-In", total: 7 };
 
 /* `slot` decides what replaces what: one garment per slot. */
 const ALL_CATEGORIES = [
@@ -78,25 +78,11 @@ export const PRODUCTS = [
     colours: [
       { id: "navy",   name: "Navy / Faded Denim", hex: "#1E2A47", hex2: "#5D7896", code: "MR-T02-NVY", images: [IMG + "stripe-navy.webp?v=sq1", IMG + "stripe-navy-back.webp?v=sq1"] },
       { id: "tobacco", name: "Tobacco",    hex: "#4F3A2C", hex2: "#E6DECD", code: "MR-T02-TOB", images: [IMG + "stripe-tobacco.webp?v=1", IMG + "stripe-tobacco-back.webp?v=1"] },
-      { id: "charcoal", name: "Charcoal", hex: "#33332F", hex2: "#1F1F1E", code: "MR-T02-CHR", images: [IMG + "stripe-charcoal.webp?v=1", IMG + "stripe-charcoal-back.webp?v=1"] },
-    ],
-  },
-  {
-    id: "henley",
-    no: "04",
-    name: "The Henley",
-    category: "tops",
-    line: "Waffle henley",
-    description: "Short-sleeved for summer, in a light waffle knit, with a smooth three-button placket, collar band and sleeve bands. In black only. A small tonal signature sits below the back neck. Garment-washed for soft colour, cut in The Square.",
-    spec: ["Cotton waffle knit, garment-washed", "The Square fit", "Smooth placket and bands", "Tonal buttons"],
-    price: UNSET.price, sizes: ["S", "M", "L"],
-    colours: [
-      { id: "black", name: "Black", hex: "#2A2A29", code: "MR-L01-BLK", images: [IMG + "henley-waffle-black-front.webp?v=sq1", IMG + "henley-waffle-black-back.webp?v=sq1"] },
     ],
   },
   {
     id: "polo",
-    no: "05",
+    no: "04",
     name: "The Polo",
     category: "tops",
     line: "Polo",
@@ -110,7 +96,7 @@ export const PRODUCTS = [
   },
   {
     id: "check-shirt",
-    no: "06",
+    no: "05",
     name: "The Check Shirt",
     category: "tops",
     line: "Shirt",
@@ -123,7 +109,7 @@ export const PRODUCTS = [
   },
   {
     id: "work-shirt",
-    no: "07",
+    no: "06",
     name: "The Work Shirt",
     category: "tops",
     line: "Shirt",
@@ -137,7 +123,7 @@ export const PRODUCTS = [
   },
   {
     id: "downtown-baggy",
-    no: "08",
+    no: "07",
     name: "The Downtown Straight",
     category: "bottoms",
     line: "Denim",
