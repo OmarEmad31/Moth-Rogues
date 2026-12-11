@@ -9,8 +9,8 @@
   --ink-2: #2A2A29;
   --halo: #ABABA7;
   --muted: #585855;
-  --sky: #ABABA7;
-  --amber: #A27C5B;
+  --concrete: #ABABA7;
+  --tobacco: #A27C5B;
 
   --f-display: "Archivo", system-ui, sans-serif;
   --f-text: "Archivo", system-ui, sans-serif;
@@ -309,9 +309,9 @@ dialog::backdrop { background: rgba(29, 29, 28, .45); }
 
 /* ---------- Hotel Stationery, to match the brand book ---------- */
 .sr-mono, .sr-label { font-weight: 600; letter-spacing: .18em; }
-.sr-loader { background: var(--sky); color: var(--ink); }
+.sr-loader { background: var(--concrete); color: var(--ink); }
 .sr-loader__meta { color: var(--muted); }
 .sr-loader__bar { background: rgba(29,29,28,.18); }
-.sr-loader__bar i { background: var(--amber); }
+.sr-loader__bar i { background: var(--tobacco); }
 .sr-head { background: var(--paper); }
 .sr-head__title b { font-weight: 900; font-stretch: 62%; font-variation-settings: "wdth" 62; text-transform: uppercase; font-size: 1.35rem; letter-spacing: 0; }
