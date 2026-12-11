@@ -1,4 +1,4 @@
-import { CATEGORIES, byId } from "./products.js?v=20261211c";
+import { CATEGORIES, byId } from "./products.js?v=20261211d";
 
 /*
  * Outfit state: one garment per slot, each slot independent.
