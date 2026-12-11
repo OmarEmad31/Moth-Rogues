@@ -87,7 +87,7 @@ function renderProducts(animate) {
         const img = colourOf(p, worn || (p.id === ui.productId ? ui.colourId : null)).images[0];
         return `<button class="sr-prod" data-prod="${p.id}" aria-current="${p.id === ui.productId}">
           <span class="sr-prod__img"><img src="${img}" alt="" loading="lazy" width="84" height="84"></span>
-          <span><span class="sr-prod__no">${p.no} / 0${COLLECTION.total} · ${esc(p.line)}</span>
+          <span><span class="sr-prod__no">${p.no} / ${String(COLLECTION.total).padStart(2, "0")} · ${esc(p.line)}</span>
           <span class="sr-prod__name">${esc(p.name)}</span>
           <span class="sr-prod__dots">${p.colours.map((c) => `<i class="sr-dot" style="background:${swatchBg(c)}" title="${esc(c.name)}"></i>`).join("")}${worn ? `<span class="sr-prod__wearing">On</span>` : ""}</span></span>
         </button>`;
@@ -126,7 +126,7 @@ function renderDetail(animate) {
   else cta = `<button class="sr-btn sr-btn--ink sr-btn--full" data-act="wear">Switch to ${esc(c.name)}</button>`;
 
   $("#detail").innerHTML = `
-    <span class="sr-detail__no">${p.no} / 0${COLLECTION.total} · ${esc(p.line)}</span>
+    <span class="sr-detail__no">${p.no} / ${String(COLLECTION.total).padStart(2, "0")} · ${esc(p.line)}</span>
     <h2 class="sr-detail__name">${esc(p.name)}</h2>
     <figure class="sr-flat"><img src="${img}" alt="${esc(p.name)}, ${esc(c.name)}, flat drawing">${views}</figure>
     <div class="sr-flat__cap"><span>${esc(c.name)}</span><span>${esc(c.code)}</span></div>

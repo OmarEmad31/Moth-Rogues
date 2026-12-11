@@ -15,7 +15,7 @@
 
 const IMG = "../assets/img/mock/";
 
-export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 9 };
+export const COLLECTION = { issue: "Issue 01", title: "Downtown", total: 10 };
 
 /* `slot` decides what replaces what: one garment per slot. */
 export const CATEGORIES = [
@@ -93,21 +93,34 @@ export const PRODUCTS = [
     ],
   },
   {
-    id: "roundel-tee",
+    id: "moon-tee",
     no: "05",
-    name: "The Roundel Tee",
+    name: "The Moon Tee",
     category: "tops",
     line: "Graphic tee",
-    description: "A clean tracked wordmark on the front. On the back, a rubber-stamp roundel: halftone moth, signature, dateline, printed twice a hair out of register.",
-    spec: ["Cream", "Carbon and ash ink", "Stamp texture", "Upper back"],
+    description: "A moth crossing a full moon, printed large on the chest in faded grey, with MOTH ROGUES and CAIRO · 2027 set small underneath. A small moth sits below the back neck.",
+    spec: ["Washed black", "Faded grey ink", "Worn print", "Chest print"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "cream", name: "Cream", hex: "#E8DCC2", code: "MR-T03-RND", images: [IMG + "roundel-front.webp?v=6", IMG + "roundel-back.webp?v=6"] },
+      { id: "black", name: "Washed Black", hex: "#2A2A29", code: "MR-T03-MON", images: [IMG + "moon-front.webp?v=1", IMG + "moon-back.webp?v=1"] },
+    ],
+  },
+  {
+    id: "sunrise-tee",
+    no: "06",
+    name: "The Sunrise Tee",
+    category: "tops",
+    line: "Graphic tee",
+    description: "The Moon Tee's daytime twin. A small moth on the chest; on the back, drawn to the light in an italic serif, the moth, and an ochre half-sun cut with three stripes.",
+    spec: ["Washed cream", "Carbon and ochre ink", "Worn print", "Back print"],
+    price: UNSET.price, sizes: ["S", "M", "L"],
+    colours: [
+      { id: "cream", name: "Washed Cream", hex: "#E4D8BE", code: "MR-T04-SUN", images: [IMG + "sunrise-front.webp?v=1", IMG + "sunrise-back.webp?v=1"] },
     ],
   },
   {
     id: "downtown-baggy",
-    no: "06",
+    no: "07",
     name: "The Downtown Straight",
     category: "bottoms",
     line: "Denim",
@@ -115,14 +128,14 @@ export const PRODUCTS = [
     spec: ["Signature tone on tone on the coin pocket", "Even fade, no wash marks"],
     price: UNSET.price, sizes: ["S", "M", "L"],
     colours: [
-      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=8"] },
-      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=8"] },
-      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=8"] },
+      { id: "indigo", name: "Raw Indigo",  hex: "#1F2944", code: "MR-D01-IND", images: [IMG + "denim-indigo.webp?v=9"] },
+      { id: "black",  name: "Faded Black", hex: "#333333", code: "MR-D01-FBK", images: [IMG + "denim-black.webp?v=9"] },
+      { id: "white",  name: "Off-White",   hex: "#EEEEE9", code: "MR-D01-WHT", images: [IMG + "denim-white.webp?v=9"] },
     ],
   },
   {
     id: "rogue-cap",
-    no: "07",
+    no: "08",
     name: "The Rogue Cap",
     category: "headwear",
     line: "Objects",
@@ -130,27 +143,27 @@ export const PRODUCTS = [
     spec: ["Washed ash", "Graphite thread signature", "Metal buckle strap"],
     price: UNSET.price, sizes: ["One size"],
     colours: [
-      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=6", IMG + "cap-back.webp?v=6"] },
+      { id: "ash", name: "Washed Ash", hex: "#B3B2AE", code: "MR-A01-ASH", images: [IMG + "cap-front.webp?v=7", IMG + "cap-back.webp?v=6"] },
     ],
   },
   {
     id: "check-shirt",
-    no: "08",
+    no: "09",
     name: "The Check Shirt",
     category: "tops",
-    line: "Summer shirt",
-    description: "A short-sleeve summer shirt in a small, even cotton check. Boxy, with a button-down collar on a stand, five buttons and one chest pocket. The signature sits tone on tone below the back neck.",
+    line: "Shirt",
+    description: "A long-sleeve shirt in a small, even cotton check, made to wear open over a tee. Boxy, with a button-down collar on a stand, five buttons, one chest pocket and buttoned cuffs. The signature sits tone on tone below the back neck.",
     spec: ["100% cotton check", "Button-down collar", "Signature at the back neck"],
     price: UNSET.price, sizes: UNSET.sizes,
     colours: [
-      { id: "charcoal", name: "Charcoal Check", hex: "#5C5C59", hex2: "#161615", code: "MR-S01-CHR", images: [IMG + "check-charcoal-front.webp?v=6", IMG + "check-charcoal-back.webp?v=6"] },
-      { id: "olive", name: "Olive Check", hex: "#5C6148", hex2: "#2E3624", code: "MR-S01-OLV", images: [IMG + "check-olive-front.webp?v=7", IMG + "check-olive-back.webp?v=7"] },
-      { id: "slate", name: "Slate Check", hex: "#5A637E", hex2: "#232A3B", code: "MR-S01-SLT", images: [IMG + "check-slate-front.webp?v=7", IMG + "check-slate-back.webp?v=7"] },
+      { id: "charcoal", name: "Charcoal Check", hex: "#5C5C59", hex2: "#161615", code: "MR-S01-CHR", images: [IMG + "check-charcoal-front.webp?v=8", IMG + "check-charcoal-back.webp?v=8"] },
+      { id: "olive", name: "Olive Check", hex: "#5C6148", hex2: "#2E3624", code: "MR-S01-OLV", images: [IMG + "check-olive-front.webp?v=8", IMG + "check-olive-back.webp?v=8"] },
+      { id: "slate", name: "Slate Check", hex: "#5A637E", hex2: "#232A3B", code: "MR-S01-SLT", images: [IMG + "check-slate-front.webp?v=8", IMG + "check-slate-back.webp?v=8"] },
     ],
   },
   {
     id: "tote",
-    no: "09",
+    no: "10",
     name: "The Tote",
     category: "accessories",
     line: "Objects",

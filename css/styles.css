@@ -1052,3 +1052,19 @@ body.index-open .nav { --nav-bg: var(--paper-hi) !important; --nav-fg: var(--ink
   *, *::before, *::after { transition-duration: .01ms !important; scroll-behavior: auto !important; }
 
 }
+
+/* ---- graphic elements: moth, moon and sun, worn print ---- */
+.gd--moth .gd__art, .gd--light .gd__art { background: var(--ink); color: #E4E4E1; }
+.gd__moth { width: 62%; height: auto; }
+.gd--worn .gd__art { background: #E8DCC2; }
+.gd__orb { position: absolute; border-radius: 50%; }
+.gd__orb--moon { width: 46%; aspect-ratio: 1; left: 12%; top: 14%; background: radial-gradient(circle at 40% 36%, #C9C4B8, #8E8A80); }
+.gd__orb--sun { width: 52%; aspect-ratio: 2 / 1; right: 8%; bottom: 0; border-radius: 999px 999px 0 0; background: #C58A2E; }
+.gd__worn { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: clamp(1.6rem, 1.1rem + 1.6vw, 2.5rem); color: #1A1714; text-align: center; padding: 0 .8rem;
+  -webkit-mask-image: radial-gradient(circle, #000 0 1.05px, transparent 1.35px); mask-image: radial-gradient(circle, #000 0 1.05px, transparent 1.35px); -webkit-mask-size: 2.4px 2.4px; mask-size: 2.4px 2.4px; }
+
+/* ---- packaging: mailer box ---- */
+.mailer { position: relative; width: min(30rem, 100%); aspect-ratio: 4 / 3; background: #1E1E1C; color: #E4E4E1; display: grid; place-items: center; transform: rotate(-1deg); box-shadow: 0 24px 40px -18px rgba(20,20,20,.55); border-radius: 3px; }
+.mailer::after { content: ""; position: absolute; inset: 9% 0 auto; height: 1px; background: rgba(228,228,225,.18); }
+.mailer__moth { width: 34%; height: auto; }
+.mailer__sig { position: absolute; bottom: 9%; font-family: "Herr Von Muellerhoff", cursive; font-size: 2rem; opacity: .8; }
