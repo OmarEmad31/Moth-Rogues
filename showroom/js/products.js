@@ -86,11 +86,11 @@ export const PRODUCTS = [
     name: "The Polo",
     category: "tops",
     line: "Polo",
-    description: "A classic polo in smooth cotton with paired stripes all over and a collar worn open, one button done up. Cut in The Square and garment-washed. No logo. Washed brown with darker stripes, or black with grey.",
+    description: "A classic polo in smooth cotton with paired stripes all over and a collar worn open, one button done up. Cut in The Square and garment-washed. No logo. Washed brown with tobacco stripes, or black with grey.",
     spec: ["Smooth cotton jersey, garment-washed", "The Square fit", "Open collar, one button", "Paired stripes all over"],
     price: UNSET.price, sizes: UNSET.sizes,
     colours: [
-      { id: "brown", name: "Washed Brown", hex: "#4B3B37", hex2: "#1F1817", code: "MR-P01-BRN", images: [IMG + "polo-club-brown-front.webp?v=1", IMG + "polo-club-brown-back.webp?v=1"] },
+      { id: "brown", name: "Washed Brown", hex: "#4B3B37", hex2: "#A27C5B", code: "MR-P01-BRN", images: [IMG + "polo-club-brown-front.webp?v=2", IMG + "polo-club-brown-back.webp?v=2"] },
       { id: "black", name: "Black / Grey", hex: "#232322", hex2: "#8F8F8B", code: "MR-P01-BLK", images: [IMG + "polo-club-black-front.webp?v=1", IMG + "polo-club-black-back.webp?v=1"] },
     ],
   },
