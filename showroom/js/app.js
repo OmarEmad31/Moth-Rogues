@@ -1,6 +1,6 @@
-import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261213e";
-import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261213e";
-import { Lookboard } from "./lookboard.js?v=20261213e";
+import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261213g";
+import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261213g";
+import { Lookboard } from "./lookboard.js?v=20261213g";
 
 /*
  * Showroom interface: catalogue rail, product-shot stage, piece details,
@@ -14,10 +14,10 @@ const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const G = window.gsap || null;
 const anim = (fn) => { if (G && !reduced) fn(G); };
 
-const DEFAULT_LOOK = { top: { productId: "moth-tee", colourId: "carbon" }, bottom: { productId: "downtown-baggy", colourId: "indigo" } };
+const DEFAULT_LOOK = { top: { productId: "moth-tee", colourId: "black" }, bottom: { productId: "downtown-baggy", colourId: "indigo" } };
 
 const outfit = new Outfit();
-const ui = { cat: "tops", productId: "moth-tee", colourId: "carbon", img: 0, lookName: "Unsaved", savedItems: null, tab: "pieces" };
+const ui = { cat: "tops", productId: "moth-tee", colourId: "black", img: 0, lookName: "Unsaved", savedItems: null, tab: "pieces" };
 let stage = null;
 
 const slotOf = (product) => catOf(product).slot;
