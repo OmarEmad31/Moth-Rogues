@@ -63,11 +63,13 @@ export class Lookboard {
 
   async dress(slot, product, colour) {
     if (!product) { delete this.items[slot]; this._changed(); return; }
-    const [front, back] = await Promise.all([
+    const [first, second] = await Promise.all([
       load(shotUrl(colour.images[0])),
       colour.images[1] ? load(shotUrl(colour.images[1])).catch(() => null) : Promise.resolve(null),
     ]);
-    this.items[slot] = { product, colour, front, back };
+    // A piece listed back first wears its back print on the look; Front and Back still mean what they say.
+    const backFirst = second && /-back\./.test(colour.images[0]);
+    this.items[slot] = { product, colour, front: backFirst ? second : first, back: backFirst ? first : second, hero: first };
     this._changed();
   }
 
@@ -270,7 +272,7 @@ export class Lookboard {
     const rects = {};
     for (const p of drawOrder) {
       const w = p.w * s, h = p.h * s, X = cx + p.dx * s - w / 2, Y = oy + p.y * s;
-      this._shot(x, p.it.front, X, Y, w, h);
+      this._shot(x, p.it.hero, X, Y, w, h);
       rects[p.s] = { X, Y, w, h };
     }
     if (tags) placed.forEach((p, i) => {

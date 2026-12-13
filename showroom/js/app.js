@@ -1,6 +1,6 @@
-import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261213g";
-import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261213g";
-import { Lookboard } from "./lookboard.js?v=20261213g";
+import { CATEGORIES, PRODUCTS, COLLECTION, UNSET, byId, catOf } from "./products.js?v=20261213q";
+import { Outfit, Looks, SLOTS, encodeLook, decodeLook } from "./outfit.js?v=20261213q";
+import { Lookboard } from "./lookboard.js?v=20261213q";
 
 /*
  * Showroom interface: catalogue rail, product-shot stage, piece details,
@@ -117,7 +117,7 @@ function renderDetail(animate) {
   const worn = wornIn(p);
   const cat = catOf(p);
   const img = c.images[Math.min(ui.img, c.images.length - 1)];
-  const views = c.images.length > 1 ? `<div class="sr-flat__tabs">${c.images.map((_, i) => `<button data-img="${i}" aria-pressed="${i === ui.img}">${i ? "Back" : "Front"}</button>`).join("")}</div>` : "";
+  const views = c.images.length > 1 ? `<div class="sr-flat__tabs">${c.images.map((_, i) => `<button data-img="${i}" aria-pressed="${i === ui.img}">${/-back\./.test(c.images[i]) ? "Back" : "Front"}</button>`).join("")}</div>` : "";
   const price = p.price != null ? esc(p.price) : `<span class="sr-tag">Not set</span><span class="sr-note">The brand book has no prices yet.</span>`;
   const sizes = p.sizes ? esc(p.sizes.join(" · ")) : `<span class="sr-tag">To be confirmed</span><span class="sr-note">${esc(UNSET.sizeNote)}</span>`;
   let cta;
@@ -128,7 +128,7 @@ function renderDetail(animate) {
   $("#detail").innerHTML = `
     <span class="sr-detail__no">${p.no} / ${String(COLLECTION.total).padStart(2, "0")} · ${esc(p.line)}</span>
     <h2 class="sr-detail__name">${esc(p.name)}</h2>
-    <figure class="sr-flat"><img src="${img}" alt="${esc(p.name)}, ${esc(c.name)}, flat drawing">${views}</figure>
+    <figure class="sr-flat"><img src="${img}" alt="${esc(p.name)}, ${esc(c.name)}, AI product visual">${views}</figure>
     <div class="sr-flat__cap"><span>${esc(c.name)}</span><span>${esc(c.code)}</span></div>
     <p class="sr-desc">${esc(p.description)}</p>
     <div class="sr-block">

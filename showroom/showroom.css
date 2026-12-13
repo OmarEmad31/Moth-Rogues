@@ -100,8 +100,8 @@ body:not(.is-loading) .sr-loader { pointer-events: none; }
 }
 .sr-prod:hover { background: var(--paper-hi); }
 .sr-prod[aria-current="true"] { border-color: var(--ink); background: var(--paper-hi); }
-.sr-prod__img { width: 84px; aspect-ratio: 1; background: var(--paper-2); display: grid; place-items: center; overflow: hidden; }
-.sr-prod__img img { width: 140%; max-width: none; }
+.sr-prod__img { position: relative; width: 84px; aspect-ratio: 1; background: var(--paper-2); display: grid; place-items: center; overflow: hidden; }
+.sr-prod__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 4px; }
 .sr-prod__no { display: block; font-family: var(--f-mono); font-size: .6875rem; color: var(--muted); letter-spacing: .1em; }
 .sr-prod__name { display: block; font-family: var(--f-display); font-weight: 800; font-stretch: 85%; font-size: 1.05rem; line-height: 1.1; letter-spacing: -0.01em; margin: .1rem 0 .35rem; }
 .sr-prod__dots { display: flex; gap: .3rem; align-items: center; }
@@ -137,7 +137,7 @@ body:not(.is-loading) .sr-loader { pointer-events: none; }
 .sr-detail__no { display: block; font-family: var(--f-mono); font-size: .6875rem; letter-spacing: .12em; color: var(--muted); }
 .sr-detail__name { margin: .3rem 0 1rem; font-family: var(--f-display); font-weight: 900; font-stretch: 80%; font-size: clamp(2rem, 2.7vw, 2.9rem); line-height: .92; letter-spacing: -0.03em; }
 .sr-flat { margin: 0 0 .5rem; background: var(--paper-2); aspect-ratio: 3 / 2; display: grid; place-items: center; overflow: hidden; position: relative; }
-.sr-flat img { width: 100%; height: 100%; object-fit: contain; }
+.sr-flat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: .25rem; }
 .sr-flat__tabs { position: absolute; right: .5rem; bottom: .5rem; display: flex; border: 1px solid var(--ink); background: var(--paper); }
 .sr-flat__tabs button { font-family: var(--f-mono); font-size: .625rem; letter-spacing: .1em; text-transform: uppercase; padding: .3rem .5rem; }
 .sr-flat__tabs button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
